@@ -1,0 +1,1899 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor,tikz,needspace}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=magenta]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{question}[thm]{Question}
+\newtheorem{conjecture}[thm]{Conjecture}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{comment}[thm]{Comment}
+\setlength{\parskip}{1pt plus 1.5pt minus 0.3pt}
+\setlength{\emergencystretch}{2em}
+\flushbottom
+\postdisplaypenalty=10000
+\clubpenalty=10000
+\widowpenalty=10000
+\setcounter{tocdepth}{1}
+\definecolor{sea}{RGB}{0,112,112}
+\definecolor{berry}{RGB}{162,23,92}
+\definecolor{night}{RGB}{40,67,145}
+\definecolor{gold}{RGB}{176,89,20}
+\title{Spectral thresholds in a transonic rubidium gas}
+\author{Teo 2.2 and Astra 6.3}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the exponent $\theta$ of the particle peak along a stationary current in the repulsive Lieb-Liniger gas at zero temperature. As the potential drops beyond the sonic point, $\theta$ changes sign, has a unique nondegenerate minimum and returns to zero from below. The minimum determines the dimensionless current. We classify the stationary points of a guide at which a spatially averaged spectrum can diverge. We also recover the local exponent at the end of a fixed aperture. The drop at the first logarithmic peak and one turning energy at any prescribed positive drop determine the coupling and current. We compute the separation of the symmetric cusp and the logarithmic peak and evaluate the thresholds for rubidium.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\addtolength{\baselineskip}{1pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+How far does a gas have to go beyond the speed of sound before its spectrum develops a divergent peak? In a rubidium example the speed of sound at the sonic point is $0.399775$ mm/s. At the onset of the divergence it is $0.397935$ mm/s. Why are the answers so close, and why are they different?
+
+Consider a stationary current $J=nu$ of atoms of mass $m$ in a guide, with line density $n$, velocity $u$ and constant coupling $g>0$. We use the repulsive Lieb-Liniger gas at zero temperature with a single filled interval of rapidities. The density is determined by the stationary Euler equations and the sound speed $c$ depends on $n$.
+
+\vfill
+\noindent{\small 2020 Mathematics Subject Classification. 82B23, 35Q82, 45Q05.\\
+Key words and phrases. Lieb-Liniger gas, rubidium, sound speed, spectral threshold.}
+
+\Needspace{10\baselineskip}
+At the top of the barrier the gas passes through $u=c$. On the supersonic side, denote by $D$ the potential energy lost per atom since the crossing. Take a momentum of magnitude $p$ against the flow. In terms of the particle dispersion $E_{\rm I}$ in the gas at rest, we have a turn at $p_t>0$, given by
+$$E_{\rm I}'(p_t)=u,\qquad B_{\rm I}(D)=up_t-E_{\rm I}(p_t)>0$$
+where the second quantity is the depth of the minimum in signed energy. The turn exists at every $D>0$.
+
+Now sample a small interval of momenta about $p_t$. Even for a perfectly uniform gas, the answer involves a second question. How much weight does the density spectrum give to each energy? With a smooth momentum window positive at the turn, the local peak is a finite cusp up to a certain drop $D_*>0$, a logarithm at $D_*$ and a divergent power beyond it \cite{IV}. Throughout the paper we use the thermodynamic spectrum of the uniform gas with the parameters at the point in question.
+
+Write $\theta$ for the local power of the energy offset from the turn. It is positive at a finite cusp, zero at a logarithm and negative at a power divergence. Once the peak has become divergent one might expect it to keep getting stronger. In fact $\theta$ eventually returns to zero from below. How many times does it change direction? Use the energy unit $S=mg^2/\hbar^2$ and the dimensionless current $j=\hbar J/S$.
+
+\begin{samepage}
+\begin{introthm}
+At every $j>0$ the exponent $\theta$ as a function of drop on the full supersonic branch has exactly one critical point. It is a nondegenerate minimum beyond the logarithmic transition. The function
+$$\zeta(j)=-\min_{D>0}\theta$$
+is an increasing real analytic diffeomorphism onto $(0,1/2)$.
+\end{introthm}
+\end{samepage}
+
+Thus the strength of the most singular peak alone determines $j$. Each exponent in $(0,1/2)$ occurs once. Each exponent in $(-\zeta(j),0)$ occurs twice.
+
+To compare the speeds, write $\gamma_h=mg/(\hbar^2n_h)$ at the sonic point. There is a third position of interest between this point and the logarithm. Denote by $D_{\rm s}$ the drop at which the $2$ leading losses from the top of the finite cusp are equal.
+
+\begin{samepage}
+\begin{introthm}
+There is exactly one such drop, with $0<D_{\rm s}<D_*$. At weak coupling, as $\gamma_h\to0$, the $2$ drops divided by $S$ have the same limit $2b_0^2/3$, where $b_0\simeq0.591516$. We have
+$$1-\frac{c_*}{c_h}\sim\frac{b_0}{3}\sqrt{\gamma_h},\qquad
+\frac{D_*-D_{\rm s}}S\sim C\gamma_h$$
+with $c_*$ the sound speed at the logarithmic peak and $C>0$ an absolute constant.
+\end{introthm}
+\end{samepage}
+
+Thus a small change in sound speed separates the sonic point from the logarithm. A still finer measurement is needed to separate the logarithm from the symmetric cusp.
+
+Suppose that one can locate the transition in the guide. It may be difficult to measure the turning frequency there. In our example the frequency is about $0.04$ Hz. What if we measure it somewhere else?
+
+\begin{samepage}
+\begin{introthm}
+Fix $m>0$ and a physical drop $D_0>0$. For the stationary supersonic branch the map
+$$(g,J)\longmapsto (D_*,B_{\rm I}(D_0))$$
+is a real analytic diffeomorphism of the positive quadrant onto $(0,\infty)\times(D_0,\infty)$.
+\end{introthm}
+\end{samepage}
+
+The same result holds for any prescribed cusp exponent in $(0,1/2)$. The frequency can be read on either side of the transition. In \cite{III} we used $2$ turning energies. Here one datum is a drop located by its exponent. Neither reading requires the density.
+
+How do we formulate the spatial measurement? At position $X$ the local spectrum in signed energy has its turn at $-B_{\rm I}(X)$. We average these measures in space and energy, taking the thermodynamic limit in each local gas first.
+
+Golovach, Minguzzi and Glazman \cite[Section IV D]{GMG} found that averaging at fixed momentum about a density maximum of order $d$ in a trap lowers the divergence exponent by $1/d$. Our local line already includes a momentum integral about a moving minimum. The current ties the density to the velocity, and the exponent can change sign inside the aperture.
+
+Consider a particularly simple experiment. Use the uniform average over $[X,X+\ell]$ with $\ell>0$ fixed. Place the left end near the logarithmic transition. At the energy of the turn at $X$ let $P_r^+,P_r^-$ be the means of this average on the adjacent intervals of length $r$ to the right and left. Form the slope
+$$L_r=\frac{P_r^+-P_r^-}{r}$$
+using just these $2$ readings.
+
+\begin{samepage}
+\begin{introthm}
+Suppose that the stationary guide is smooth and $B_{\rm I}'$ is nowhere zero on a sufficiently small interval about the spectral transition. For $X$ near the transition with $[X,X+\ell]$ in this interval we have
+$$\lim_{r\downarrow0}\frac{L_{4r}-L_{2r}}{L_{2r}-L_r}=2^{\theta(X)}$$
+with limit $1$ precisely at the logarithmic transition.
+\end{introthm}
+\end{samepage}
+
+The average is finite. Its slopes retain the local exponent. What happens at a stationary point of the turning energy in the interior of a smooth window?
+
+The exponent shift is the one in \cite{GMG}. We compute the phase and both coefficients for even and odd orders. To classify the divergences we vary the drop at which the stationary point is placed, allowing different guides at the same current.
+
+\begin{samepage}
+\begin{introthm}
+Suppose the first nonconstant term of the drop along a smooth guide at a supersonic position $X_0$ has order $k\ge2$. Use a smooth spatial weight positive at $X_0$ and supported sufficiently close to it. The averaged line at the corresponding energy has effective exponent
+$$\Theta=\theta(X_0)+1/k$$
+with a power divergence for $\Theta<0$, a logarithm for $\Theta=0$ and a finite continuous profile for $\Theta>0$. For $k=2$ the profile is always finite. For each $k\ge3$ put $j_k=\zeta^{-1}(1/k)$. Below $j_k$ the profile is finite at every positive drop. At $j_k$ there is a single logarithm, at the minimum of $\theta$. Above $j_k$ there is exactly one interval of power divergence, with a logarithm at each end and a finite profile elsewhere. Its width in units of $S$ is asymptotic to a positive constant times $\sqrt{j-j_k}$ as $j\downarrow j_k$.
+\end{introthm}
+\end{samepage}
+
+The coefficient and the phase of the long time term give additional information. At a positive drop $D$, take the Fourier transform with kernel $e^{-it\varepsilon}$ of the local spectrum near the turn. Removing the oscillation $e^{itB_{\rm I}}$ leaves a leading coefficient of argument $\phi$.
+
+\begin{samepage}
+\begin{introthm}
+For every fixed physical drop $D>0$ the map
+$$(g,J)\longmapsto\left(\frac{B_{\rm I}(D)}D,\phi\right)$$
+is a real analytic diffeomorphism from the positive quadrant onto $(1,\infty)\times(-\pi/4,\pi/4)$.
+\end{introthm}
+\end{samepage}
+
+We show how to read the phase with a symmetric spatial window and the exponent with an unknown window profile.
+
+Our results on spatial averaging concern the specified integrals of local spectra. A microscopic derivation of the response of an inhomogeneous many-body state would be an additional problem.
+
+The proofs rely on $2$ computer assisted estimates. The minimum theorem uses the bound on the derivative of the sound speed in \cite{I}. The inversions in Theorems C and F also use the strict sign of a particle branch derivative established by interval arithmetic in \cite{III}.
+
+The paper is organized as follows. Sections 1-3 describe the gas, the stationary profiles and the local spectrum. Sections 4-6 deal with the 2 special drops, the minimum of the exponent and the inverse problem. Sections 7-9 study spatial and energy averages. Sections 10-12 treat the Fourier phase, stationary points in the guide and the rubidium example.
+
+\medskip
+\noindent\textit{Acknowledgments.} We thank Claude for a detailed report, for pointing out the general exponent rule in \cite{GMG} and for contributing numerical tests of the spatial averages.
+
+\section{The gas in a guide}
+
+A current in a narrow guide carries the same number of atoms per second through every cross section. A decrease in line density therefore has $2$ effects. The gas speeds up, and the speed of sound relative to the gas decreases. We use the equation of state of Lieb and Liniger \cite{LL} to calculate both changes.
+
+For atoms of mass $m$ on the line, the Hamiltonian of the uniform gas is
+$$-\frac{\hbar^2}{2m}\sum_{i=1}^N\partial_{q_i}^2+g\sum_{i<j}\delta(q_i-q_j)$$
+with $g>0$. We work at zero temperature. Our local states are translates in velocity of ground states in the thermodynamic limit. A single interval of occupied rapidities describes each state in its own rest frame.
+
+Let $n,u,c$ denote line density, flow speed and sound speed. Use the units of velocity, energy and length
+$$v_g=\frac g\hbar,\qquad S=mv_g^2,\qquad l_g=\frac{\hbar}{mv_g}$$
+respectively. We use the same letters for quantities in these units whenever $\hbar=m=g=1$. In particular the dimensionless density is $nl_g=1/\gamma$, with $\gamma=mg/(\hbar^2 n)$ in physical units. We distinguish the physical current $J$ from the dimensionless current $j=\hbar J/S$.
+
+Here are the integral equations in these units. The argument $Q$ is the upper endpoint of the occupied interval in the rest frame.
+
+\begin{samepage}
+\begin{defn}
+For $Q>0$ put
+$$k(v)=\frac{1}{\pi(1+v^2)},\qquad \mathcal K f(s)=\int_{-Q}^Q k(s-y)f(y)\,dy$$
+and let $Z,W,R$ be given by
+$$Z=1+\mathcal K Z,\qquad W=s+\mathcal K W,\qquad
+R(s,t)=k(s-t)+\mathcal K R(\cdot,t)(s)$$
+with the same formulas on the exterior. We put
+$$U=W/Z,\qquad d=Z(Q),\qquad c=U(Q),\qquad n=\frac1{2\pi}\int_{-Q}^Q Z(y)\,dy$$
+and use $Q$ as the argument of the last $3$ functions.
+\end{defn}
+\end{samepage}
+
+Indeed the largest row integral is $2\arctan(Q)/\pi<1$, so these equations have unique solutions by iteration and $Z>1$, $R>0$. They depend analytically on the endpoints and observation points, by rescaling the interval and using local inversion. Write $R_\pm(s)=R(s,\pm Q)$ and $r=R(Q,-Q)$.
+
+We collect the identities needed to change from rapidity to density. A prime on a function of $Q$ alone denotes a total derivative, whereas $Z_Q$ keeps $s$ fixed.
+
+\begin{samepage}
+\begin{lem}
+In the above notation we have
+$$\begin{array}{ll}
+ Z_Q=d(R_++R_-),& Z_s=d(R_- - R_+),\\
+ W_Q=-cZ_s,& W_s=Z-cZ_Q
+\end{array}$$
+and
+$$\frac{d'}d=2r,\qquad n'=\frac{d^2}{\pi}=\frac nc,\qquad
+c'=1-4cr=\frac{d\log c}{d\log n}$$
+for all $Q>0$.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+Differentiate the integral equations first in the endpoint and then in the observation point. In the latter calculation integrate by parts in $y$. Evenness of $Z$ and oddness of $W$ give the boundary terms, and inversion gives the first array. Evaluating at the moving endpoint gives the derivatives of $d,c$. Differentiation of the integral of $Z$ gives $\pi n'=d^2$, since $\int_{-Q}^Q R_\pm=d-1$ by symmetry of the resolvent. Finally $(cd^2)'=d^2$ and both $cd^2$ and $\pi n$ vanish at zero. This proves the remaining identities.
+\end{proof}
+
+We use the sound law of \cite{I}. The quantity $\alpha=c'$ decreases strictly from $1$ to $1/2$. In particular $Q/2<c<Q$. The chemical potential $\mu_{\rm ch}$, normalized to vanish at zero density, satisfies $n\,d\mu_{\rm ch}/dn=c^2$. Thus
+$$\mu_{\rm ch}(Q)=\int_0^Q c(y)\,dy,\qquad
+\frac12c(Q)^2<\mu_{\rm ch}(Q)<c(Q)^2$$
+by comparing the derivatives of the $3$ functions. We also use $U_s>1/2$ from \cite{III}, and $R_+(s)>R_-(s)$ for $s>0$. The latter follows by writing the difference equation on the positive half of the interval, where the source and the kernel difference are positive.
+
+For the particle of Lieb \cite{Lieb}, put
+$$P(s)=\int_Q^s Z(v)\,dv,\qquad E(s)=\int_Q^s W(v)\,dv,\qquad s\ge Q$$
+so that $E_{\rm I}(P(s))=E(s)$ and the group velocity is $U(s)$. Given $u>c$, there is a unique $s>Q$ with $U(s)=u$, since $U(s)\sim s$ at infinity. Then
+$$p_t=P(s),\qquad E_{\rm I}''(p_t)=\frac{U_s(s)}{Z(s)}>0$$
+at the minimum of $E_{\rm I}(p)-up$. We take $p$ positive against the flow. In particular the signed energy at the minimum is negative.
+
+\section{Transonic solutions}
+
+Work first in physical units. For an external potential energy per atom $V(X)$ the stationary Euler equations are
+$$nu=J,\qquad \mu_{\rm ch}(n)+\frac{m u^2}2+V(X)=C_{\rm tot}$$
+where $J>0$ is the magnitude of the current. We orient $X$ so that $X>0$ is the subsonic side at the crossing under consideration. A sonic state has density $n_h$ determined by $n_hc_h=J$, with $c_h=c(n_h)$. This equation has a unique solution by strict increase and the endpoint limits of $nc$.
+
+In the units of the gas let $q$ solve $n(q)c(q)=j$ and write
+$$C(Q,j)=\mu_{\rm ch}(Q)+\frac{j^2}{2n(Q)^2},\qquad C_h(j)=C(q,j),\qquad x=C(Q,j)-C_h(j)$$
+for the Bernoulli energy, its sonic value and the drop. At fixed current,
+$$C_Q=c-u^2/c,\qquad C_{QQ}(q,j)=2(1+\alpha_h),\qquad C_h'(j)=c_h/n_h$$
+by the identities for $n$ and $c$. Here and below a subscript $h$ denotes evaluation at $q$. Thus $C$ decreases from infinity to its minimum and then increases to infinity. The lower density solution $Q<q$ is supersonic.
+
+If the solution is sonic at zero, $C_{\rm tot}=S C_h(j)+V(0)$. In particular $V(0)$ must be a maximum on the entire interval of existence and
+$$D(X)=V(0)-V(X),\qquad x(X)=D(X)/S$$
+are the physical and dimensionless drops. Which choices of the $2$ roots give smooth profiles? The answer also covers barriers with several maxima of equal height.
+
+\begin{samepage}
+\begin{thm}\label{guide}
+Suppose that $D\ge0$ is smooth on an open interval and all its zeros are of finite order. Before prescribing which side is subsonic there are exactly $2$ smooth stationary profiles for the specified Bernoulli constant and current. At a zero of order $2l$ the profile switches branches if and only if $l$ is odd. At a crossing of order $2$, with $D(X)=a_0X^2+O(X^3)$, we have
+$$|(u-c)'(0)|=\sqrt{\frac{a_0(1+\alpha_h)}m}$$
+in physical units.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+The signed coordinate $y=\operatorname{sgn}(Q-q)\sqrt x$ is a real analytic diffeomorphism from $Q>0$ onto the line \cite{III}. Indeed the double zero at $q$ gives $y'(q)=\sqrt{1+\alpha_h}$, and the derivatives away from the zero have the right sign by the Bernoulli formula. Thus we need exactly the smooth signed square roots of $D/S$.
+
+At a zero $X_0$ write $D/S=(X-X_0)^{2l}a(X)$ with $a$ smooth and positive locally. On either side a solution is $\pm(X-X_0)^l\sqrt{a(X)}$. Its derivative of order $l$ agrees across the zero precisely when the signs in this expression agree. The zeros are locally finite, so an initial sign determines the profile everywhere. Finally $(u-c)_Q=-1-\alpha_h$ at $q$ in dimensionless units. Use the derivative of $y$ and $v_g/\sqrt S=1/\sqrt m$ to obtain the slope.
+\end{proof}
+
+For instance, 2 consecutive quadratic maxima at the same height force a supersonic interval between them if the initial branch is subsonic. An isolated maximum with a quartic drop only touches the sonic state on a smooth profile. At an infinitely flat zero the parity argument no longer applies. For $D/S=\exp(-1/X^2)$ off zero, either sign on either side gives a smooth profile after extension at zero.
+
+On the particle branch we write
+$$\mathcal B(x,j)=uP(s)-E(s),\qquad B_{\rm I}(D)=S\mathcal B(D/S,j),\qquad F(x,j)=\frac{\mathcal B(x,j)}x$$
+where $U(s)=u=j/n(Q)$ and $Q<q$. We shall also use $B_{\rm I}(X)$ for the value at position $X$ when the independent variable is distance. To differentiate the energy put
+$$z=Z(s;Q),\qquad Y=\frac{W(s)-P(s)}{\pi n}$$
+using the charges of Campbell and Gangardt \cite{CG} in the convention of \cite{III}.
+
+\Needspace*{6\baselineskip}
+\begin{samepage}
+\begin{prop}\label{energyfacts}
+On the particle branch, with $\ell_h=c_h/n_h$, we have
+$$\mathcal B_x=z,\qquad \mathcal B_j=\ell_h z-\pi Y,\qquad
+1<z<F<d(q)$$
+and $z_x<0$, $F_x<0$. In particular the map from drop to depth preserves the order of every finite order stationary point in a supersonic interval.
+\end{prop}
+\end{samepage}
+
+\begin{proof}
+The differential at the turn has no term in $ds$ by stationarity. Integration of the endpoint identities gives $P_Q=(P-W)/c$ and $E_Q=-cZ(s)$. Consequently
+$$d\mathcal B=P\,du+\left(cz+\frac{u(P-W)}c\right)dQ
+=z\,dC-\pi Y\,dj$$
+where $W=uz$. This gives the derivatives. By the fixed current comparison in \cite{III}, $z$ increases with strictly positive derivative in $Q$ and tends to $d(q)$ as $Q\uparrow q$. Since $x_Q<0$, this gives $z_x<0$. Now $\mathcal B(0,j)=0$, so $F$ is the average of $z$ from $0$ to $x$ and $xF_x=z-F<0$. The last assertion follows from $dB_{\rm I}/dD=z>1$.
+\end{proof}
+
+In particular the drift of the turn in a spatial interval of length $\ell$ is governed to first order by $zD'(X)\ell$. This identity includes the change of density along the current.
+
+\section{The spectral threshold}
+
+At a given supersonic position, a density probe samples a small interval of momenta about the turn. With $\mathcal S$ the density structure factor of the gas at rest and $W_0$ smooth, positive at $p_t$ and supported sufficiently close to it, the spectrum is
+$$\mathcal R(\varepsilon)=\int W_0(p)\mathcal S(p,\varepsilon+up)\,dp$$
+in the sense of measures. We take $W_0\ge0$ and use a smooth energy cutoff equal to one near the minimum whenever taking a Fourier transform. Only a neighborhood of the given turn is used.
+
+At fixed momentum the power law at the particle mode was studied by Khodas, Pustilnik, Kamenev and Glazman \cite{K}. Imambekov and Glazman \cite{IG} obtained the exact threshold exponents. See also the review by Imambekov, Schmidt and Glazman \cite{ISG}. The distinction here is that the momentum integral passes through a quadratic minimum of the signed energy.
+
+The exponents can be written in terms of the charges. In dimensionless units put
+$$A=z/d,\qquad B=dY,\qquad a=\frac{(A+B)^2}{4},\qquad b=\frac{(A-B)^2}{4}$$
+where $d=d(Q)$ at the local density. Thus $B$ alone is a charge. We have $0<B<A<1$ on the particle branch \cite{IV}. Define
+$$\mu_*=1-a-b,\qquad \theta=\frac12-\mu_*,\qquad
+\phi=\pi(\theta/2-b)=\frac\pi2\left(zY-\frac12\right)$$
+so $-1/2<\theta<1/2$ and $-\pi/4<\phi<\pi/4$.
+
+We use the local result of \cite{IV} for the full thermodynamic spectrum. At signed offset $v=\varepsilon+B_{\rm I}$ the singular terms for $\theta\ne0$ are $C_\pm |v|^\theta$, with
+$$\frac{C_+}{C_-}=\frac{\cos(\pi b)}{\sin(\pi a)},\qquad \operatorname{sgn} C_\pm=-\operatorname{sgn}\theta$$
+using the sign of $v$. The constant term is common to both sides. At $\theta=0$ the term is $L_0\log(1/|v|)$, with $L_0>0$ and a difference $\pi L_0\tan(\pi b)$ of the right and left finite parts. These assertions concern a momentum integral. No differentiated expansion at each individual momentum is required.
+
+Here is the distinction between changing the velocity at fixed density and following a current. At fixed $Q$ the charges $A,B$ decrease strictly with $s$, since
+$$A_s=R_- - R_+,\qquad B_s=-R_+-R_-$$
+by the endpoint identities. The pair decreases from $(1,1)$ at $s=Q$ to $(1/d,0)$ at infinity. Thus there is exactly one $s_*(Q)=Q+w_*(Q)$ where $A^2+B^2=1$. Write
+$$u_*(Q)=U(s_*(Q)),\qquad M_*=u_*/c,\qquad j_*(Q)=n(Q)u_*(Q)$$
+for the corresponding velocity, Mach number and current. We use the following results from \cite{IV}. The displacement $w_*$ has negative derivative, $w_*>0.66$ and $j_*$ maps the positive axis onto itself analytically with positive derivative.
+
+\begin{samepage}
+\begin{prop}\label{twopoints}
+At fixed $j>0$, $\theta$ has exactly one zero $x_*(j)$ with $\theta_x(x_*,j)<0$. The phase $\phi$ decreases with strictly negative derivative from $\pi/4$ to $-\pi/4$ as $x$ goes from zero to infinity. Its zero $x_{\rm s}$ lies strictly between $0$ and $x_*$ and is the unique symmetric cusp.
+\end{prop}
+\end{samepage}
+
+\begin{proof}
+Regard $\theta$ for a moment as a function of $(Q,j)$. At fixed $Q$ it decreases with strictly negative derivative in $j$, because $s$ increases. Differentiate its zero at $j=j_*(Q)$. The partial derivative in $Q$ there is positive. Since $x_Q<0$ at fixed $j$, this proves transversality and the sign changes from positive to negative.
+
+For the phase, along a fixed current both $z$ and $Y$ have strictly positive derivatives in $Q$ by the endpoint comparison of \cite{III}. Their product is $1$ at $q$ and tends to zero as $Q\downarrow0$, when $s\to\infty$. At $x_*$ we have $\phi=-\pi b<0$. Finally in a finite cusp equality of the coefficients means $\cos(\pi b)=\sin(\pi a)$, or $a-b=1/2$ since $a+b>1/2$. This gives exactly $\phi=0$, with $\theta=2b$.
+\end{proof}
+
+In physical units $D_*=Sx_*(j)$ and $D_{\rm s}=Sx_{\rm s}(j)$. The corresponding positions are obtained by taking the preimages of these values on the supersonic part of the guide. A strictly monotone drop attains either value at most once. A barrier with a shallower drop can have a sonic point and only finite cusps. For a profile which returns to the same drop there can be several positions giving the same spectrum.
+
+The sound speed comparison can be made without specifying the barrier. Write $M=u/c$ on the current and $\gamma_h=1/n(q)$ in the units of the gas.
+
+\begin{samepage}
+\begin{thm}\label{soundgap}
+At every $M>1$ we have
+$$M^{-1/2}<\frac{c}{c_h}<M^{-1/3}$$
+on the stationary branch. At the logarithmic threshold, as $\gamma_h\downarrow0$, we have
+$$1-\frac{c_*}{c_h}\sim\frac{b_0}{3}\sqrt{\gamma_h},\qquad
+1-\frac{n_*}{n_h}\sim\frac{2b_0}{3}\sqrt{\gamma_h}$$
+where $M_*(\gamma)=1+b_0\sqrt\gamma+O(\gamma)$ at fixed density in the weak coupling limit, with $b_0\simeq0.591516$.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Along the current $d\log M=-(1+\alpha)d\log n$. Divide $d\log c$ by this identity and integrate, using $1/3<\alpha/(1+\alpha)<1/2$. As $j\to\infty$, the critical $Q$ tends to infinity by the increasing bijection $j_*$. The expansion of \cite{IV} implies $M_*\to1$. The bounds just obtained give $c_*/c_h\to1$ and hence $n_*/n_h\to1$ by the current constraint. Thus $\gamma_*\sim\gamma_h$, where $\gamma_*$ is the coupling at the threshold. In the integrals for $\log c$ and $\log n$ the coefficients tend uniformly to $-1/3$ and $-2/3$, respectively. This proves both equivalents.
+\end{proof}
+
+For a quadratic drop $D(X)=a_0X^2$ the distance to the logarithm is $\sqrt{Sx_*/a_0}$. Its product with $|(u-c)'(0)|$ is $v_g\sqrt{(1+\alpha_h)x_*}$. This expression separates the intrinsic velocity scale of the gas from the choice of curvature.
+
+\section{Two spectral landmarks}
+
+Suppose that the $2$ leading losses from the top of a cusp have just become equal. How much farther must we go before the peak diverges? At the symmetric point $x_{\rm s}$ we have $\theta=2b>0$. At the logarithm $x_*$ we have $\phi=-\pi b<0$. The small exponent $b$ thus enters the comparison twice, once at each end of the interval.
+
+We work in the units of the gas and put
+$$G=zY=AB,\qquad \mathcal B_{\rm s}=\mathcal B(x_{\rm s},j),\qquad \mathcal B_*=\mathcal B(x_*,j)$$
+so that the physical energy separation is $S(\mathcal B_*-\mathcal B_{\rm s})$. The equations for the $2$ drops are
+$$G(x_{\rm s},j)=\frac12,\qquad G(x_*,j)=\frac12-2b(x_*,j)$$
+since $G=a-b$ and $\theta=a+b-1/2$. These equations allow us to compare the drops without computing either one to the precision of their difference.
+
+Consider first a small current. The rapidity of the symmetric cusp stays bounded even though the rapidity of the logarithm goes to infinity.
+
+\begin{samepage}
+\begin{prop}
+As $j\downarrow0$ we have
+$$x_{\rm s}=\frac12-\left(1+\frac{\pi}{2}\right)j+O(j^{3/2}),\qquad x_*\sim\frac{1}{2\pi^4j^2}$$
+for the drops. The corresponding depths satisfy
+$$\mathcal B_{\rm s}=\frac12-j+O(j^{3/2}),\qquad \mathcal B_*=x_*+\pi j+O(j^{3/2})$$
+with the same energy unit in both formulas.
+\end{prop}
+\end{samepage}
+
+\begin{proof}
+Put $\ell_0=2Q$ and $k(v)=1/[\pi(1+v^2)]$. For $s$ in a compact subinterval of $(0,\infty)$ the small interval equations give
+$$Z(s)=1+\ell_0k(s)+O(\ell_0^2),\qquad W(s)=s+O(\ell_0^2),\qquad n=\frac{\ell_0}{2\pi}+O(\ell_0^2)$$
+by one substitution, since $Z=1+O(\ell_0)$ and $W=O(\ell_0)$ on the filled interval.
+
+For the other charge use $B=\int_s^\infty(R_+(v)+R_-(v))\,dv$, with $R_\pm(v)=R(v,\pm Q)$. The integrand is the convolution of $k$ with a symmetric measure on $[-Q,Q]$ of mass $2d$. Indeed the measure has a unit mass at each end and density $R_++R_-$ inside, and each column integrates to $d-1$ on this interval. Taylor expansion of the integrated kernel gives
+$$G=Z(s)\frac{B}{d}=(1+\ell_0k(s))\left(1-\frac{2}{\pi}\arctan s\right)+O(\ell_0^2)$$
+because the first moment of the measure vanishes.
+
+At fixed $Q$ the product $G$ decreases strictly with $s$. Bracketing the level $1/2$ first gives $s\to1$ as $\ell_0\to0$. The derivative of the limiting product at $1$ is $-1/\pi$, so at the symmetric cusp
+$$s=1+\frac{\ell_0}4+O(\ell_0^2),\qquad u=1+\left(\frac14-\frac{1}{2\pi}\right)\ell_0+O(\ell_0^2)$$
+by division of $W$ by $Z$. Here $Q<q$ and $q\to0$ with $j$, so the expansion applies along the current and gives $\ell_0=2\pi j+O(j^2)$.
+
+The sonic Bernoulli value is $\pi j+O(j^{3/2})$, since $q\sim\sqrt{\pi j}$, $c(q)=q+O(q^2)$ and $d\mu_{\rm ch}/dq=c(q)$. More precisely $j=n(q)c(q)=q^2/\pi+O(q^3)$. At the symmetric cusp $\mu_{\rm ch}(Q)=O(j^2)$, giving the first formula for the drop. The equivalent for $x_*$ is the small current result of \cite{IV}. Finally the estimate
+$$\mathcal B(x,j)-x=2j\arctan\sqrt{2x}+O(j^{3/2})$$
+from \cite{III} is uniform on the whole particle branch. At the $2$ drops the arctangent equals $\pi/4+O(j)$ and $\pi/2+O(j)$ respectively, which proves the assertions on the depths.
+\end{proof}
+
+For a large current the difference between the drops tends to zero. To compute it, recall the edge profile and its primitives from \cite{IV,II,III}. With $w=s-Q$ put
+$$H(w)=\lim_{Q\to\infty}\frac{Z(Q+w;Q)}{d(Q)},\qquad T(w)=\int_0^w H(v)\,dv,\qquad I(w)=\int_0^w T(v)\,dv$$
+and let $\Psi=T/H$. On $w\geq0$ we have $H(0)=1$, $H'<0$ and $H(\infty)=0$. Thus $\Psi$ increases from zero to infinity with strictly positive derivative. Define $w_0$ by $H(w_0)=1/\sqrt2$ and set
+$$\nu_0=\Psi(w_0)=\frac{4b_0}{3},\qquad x_\infty=\frac38\nu_0^2=\frac23 b_0^2,\qquad T_0=T(w_0)$$
+where $b_0$ is the constant in the weak coupling expansion of the critical Mach number.
+
+We need a derivative along the current. Expanding the $2$ drops separately with errors $o(1/Q)$ would give too little information about their difference.
+
+\begin{samepage}
+\begin{lem}
+Put $\nu=\sqrt{8x/3}$ and $v=\Psi^{-1}(\nu)$. As $j\to\infty$ we have
+$$G(x,j)\to H(v)^2,\qquad j^{2/3}b(x,j)\to\frac{T(v)^2}{64}$$
+on compact subintervals of $x>0$. The first convergence holds in $C^1$ and the second is uniform.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+We have $q\sim2j^{1/3}$, $Q-q\to-\nu/2$ and $w\to v$, the last $2$ limits in $C^1$ by the turning point calculation of \cite{III}. At fixed $w$ the expansions of \cite{IV} give
+$$A=H(w)+\frac{3T(w)}{8Q}+o(Q^{-1}),\qquad B=H(w)-\frac{T(w)}{8Q}+o(Q^{-1})$$
+uniformly on compact intervals. Substitution in $b=(A-B)^2/4$ gives the second limit.
+
+For the first limit, $A$ converges smoothly in $w$ and its partial derivative in $Q$ at fixed $w$ tends to zero by the edge estimates of \cite{II}. For the difference of the charges we have the exact derivatives
+$$\partial_w(A-B)=2R_-(s),\qquad \left.\partial_Q(A-B)\right|_w=4R_-(s)-2R(Q,-Q)(A+B)$$
+by differentiation of the endpoint equations. Both tend uniformly to zero since $R_-(s)\leq R(Q,-Q)A$ for $s\geq Q$ and $R(Q,-Q)=O(1/Q)$ by \cite{IV}. The chain rule now gives the assertion for the product.
+\end{proof}
+
+Write
+$$\kappa=-\frac{8H(w_0)H'(w_0)}{3\nu_0\Psi'(w_0)},\qquad C=\frac{T_0^2}{32\kappa}$$
+so that $-\kappa$ is the derivative of the limiting product at $x_\infty$. Numerically $\kappa\simeq0.59430$ and $C\simeq0.016354$.
+
+\begin{samepage}
+\begin{thm}
+As $j\to\infty$ the $2$ drops tend to $x_\infty$ and
+$$x_*-x_{\rm s}\sim Cj^{-2/3},\qquad \mathcal B_*-\mathcal B_{\rm s}\sim\sqrt{\frac{\pi}{2}}\,Cj^{-1/2}$$
+whereas the depths themselves satisfy
+$$\mathcal B_{\rm s}\sim\mathcal B_*\sim\frac{3\sqrt\pi}{4}\big(\nu_0 T_0-I(w_0)\big)j^{1/6}$$
+in the dimensionless units.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+The limit of $x_*$ is known from \cite{IV}. The level $G=1/2$ is bracketed by any $2$ positive drops on opposite sides of $x_\infty$ for large $j$, so $x_{\rm s}$ has the same limit. By the mean value theorem
+$$-(x_*-x_{\rm s})G_x(\xi,j)=2b(x_*,j)$$
+at an intermediate drop $\xi$. The derivative tends to $-\kappa$ and the right hand side is equivalent to $T_0^2j^{-2/3}/32$ by the lemma.
+
+Throughout this interval $\mathcal B_x=z=dA$ with $d\sim\sqrt{\pi Q/2}$ and $A\to1/\sqrt2$. Thus $\mathcal B_x\sim\sqrt{\pi/2}\,j^{1/6}$ uniformly. Integrating gives the depth difference. For the individual depths the particle profile of \cite{III} gives
+$$\frac{\mathcal B(x,j)}{d(q)}\to\frac34\big(\nu_0 T_0-I(w_0)\big)$$
+whenever $x\to x_\infty$. Using $d(q)\sim\sqrt\pi\,j^{1/6}$ finishes the proof.
+\end{proof}
+
+Since $\gamma_h=1/n(q)\sim j^{-2/3}$, we have $(D_*-D_{\rm s})/S\sim C\gamma_h$. Thus the separation in units of $S$ is of second order in $\sqrt{\gamma_h}$, while the relative change in the sound speed in Theorem \ref{soundgap} is of first order.
+
+To see the change of line shape within this small interval, measure the drop from the symmetric point in units of the separation.
+
+\begin{samepage}
+\begin{cor}
+At $x=x_{\rm s}+y(x_*-x_{\rm s})$ we have
+$$j^{2/3}\theta\to\frac{T_0^2}{32}(1-y),\qquad j^{2/3}\phi\to-\frac{\pi T_0^2}{64}y$$
+uniformly for bounded $y$ as $j\to\infty$.
+\end{cor}
+\end{samepage}
+
+\begin{proof}
+Integrate $G_x=-\kappa+o(1)$ from $x_{\rm s}$ to $x$. This gives $j^{2/3}(G-1/2)\to-\kappa Cy$ uniformly on the stated sets. Use $\phi=\pi(G-1/2)/2$ and $\theta=G-1/2+2b$ together with the uniform estimate for $b$.
+\end{proof}
+
+For instance, take a quadratic drop $D(X)=a_0X^2$ up to both positions and measure distances by $\xi=|X|\sqrt{a_0/S}$. The $2$ distances are $\sqrt{x_{\rm s}}$ and $\sqrt{x_*}$. Their difference is equivalent to
+$$\frac{1}{\sqrt2\,\pi^2j}\quad(j\downarrow0),\qquad \frac{C}{2\sqrt{x_\infty}}j^{-2/3}\quad(j\to\infty)$$
+by rationalizing the difference of the square roots. The second coefficient is about $0.01693$. Even when the distance from the sonic point is well resolved, the interval between symmetry and divergence can occupy a small fraction of it.
+
+\section{The minimum of the exponent}
+
+At fixed current the exponent starts at $1/2$, crosses zero and tends back to zero from below. How many times does it change direction? We use $Q$ as the independent variable. This reverses the order of the drops but preserves the number and nature of the critical points. Our strategy is to look only at a possible stationary point. The first derivative equation forces the turn far enough outside the occupied interval to give a sign to the second derivative.
+
+In this section a dot denotes $c\,d/dQ$ along $j=nU(s;Q)$, thus differentiation in $\log n$ at fixed current. Use the notation
+$$G_0=R_++R_-,\qquad E_0=R_+-R_-,\qquad
+ \rho=\frac{cG_0}{A},\qquad \sigma=\frac{cE_0}{A},\qquad v=\frac BA$$
+at $s>Q$. We have $0<v<1$ and $0<\sigma<\rho$. Write
+$$p=2cr=\frac{1-\alpha}{2},\qquad L=p(1-v^2),\qquad M=\frac uc$$
+where $r=R(Q,-Q)$. We use the endpoint comparison of \cite[Section 4]{III} and the sound bound of \cite{I} in the form
+$$0<\rho-\sigma=\frac{2cR_-}{A}<p<\frac14,\qquad
+\frac{\dot p}p\le1-p,\qquad \frac{\dot M}M=-2(1-p)$$
+where the derivative bound follows from the decrease of $p/\sqrt{nc}$ and the last identity follows from the current constraint. The bound $p<1/4$ uses the finite interval certificate of \cite{I}.
+
+The derivatives of $U$ at the turn are $U_s=1-\rho+M\sigma$ and $U_Q=\sigma-M\rho$. Put
+$$h=-\left.\frac{ds}{dQ}\right|_j=\frac{M(1-\rho)+\sigma}{1-\rho+M\sigma},\qquad
+ \lambda=\rho+h\sigma,\qquad \nu=\sigma+h\rho$$
+by implicit differentiation. Since $\dot A/A=\lambda-p$ and $\dot B/A=\nu+pv$, we obtain
+$$\frac{\dot\theta}{A^2}=\lambda+v\nu-L,\qquad
+\dot v=\nu+(2p-\lambda)v$$
+using $\theta=(A^2+B^2-1)/2$. The following rearrangement avoids differentiation of $h$.
+
+\begin{samepage}
+\begin{lem}\label{rootidentity}
+At any stationary point of the exponent along the current we have
+$$0<\rho< L,\qquad h>1,\qquad 0<\lambda<L,\qquad
+ h-1\ge\frac34(M-1)$$
+and in a neighborhood of the point the derivative $\dot\theta$ is a strictly positive smooth multiple of $K-1$, where
+$$K=(1+Mv)\left(\frac{\rho}{L}+\frac{\sigma^2}{L(1-\rho)}\right)
+ +\left[M(1-L)+v\right]\frac{\sigma}{L(1-\rho)}$$
+in the notation above.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+Put $H=\rho(1-\rho)+\sigma^2$. This is positive since $\rho^2-\sigma^2<2p\rho$. Substitution gives
+$$U_s\frac{\dot\theta}{A^2}=(1+Mv)H+[M(1-L)+v]\sigma-(1-\rho)L$$
+so at a zero we have $\rho<1$. Division by $(1-\rho)L$ gives the asserted identity. Since $K=1$ there, its first summand gives $\rho<L<1/4$. Thus $\rho+\sigma<1$, giving $h>1$ and $0<\lambda=L-v\nu<L$. Finally
+$$h(1-\rho)=M(1-\lambda)+\sigma,\qquad
+ h-1=(M-1)\frac{1-\lambda}{1-\rho+\sigma}$$
+by the formula for $h$. This proves the bounds.
+\end{proof}
+
+We give some details about the positive measures used to estimate the columns. For $-Q\le y\le Q$ put
+$$\mu_\pm(dy)=\delta_{\pm Q}(dy)+R(y,\pm Q)\,dy$$
+with $\delta_{\pm Q}$ the unit point mass. Each measure has mass $d$ and its first moment is $\pm cd$, by evaluating the dressed functions $Z,W$ at $\pm Q$ and using symmetry of the resolvent. Their sum is even. Their difference is odd and positive on the positive half of the interval, where its first moment is $cd$. Integrating $k(s-y)$ against them gives $R_\pm(s)$, and integrating $\arctan(1/(s-y))/\pi$ against their sum gives $B$.
+
+Write $w=s-Q$ and $g_0(t)=\arctan(t)/\pi$. We use
+$$d\ge\frac1{1-g_0(2Q)},\qquad B\ge 2d g_0(1/s),\qquad
+ A\le1-e(2Q,w),\qquad e(t,w)=g_0(t)+g_0(w)-g_0(t+w)$$
+as follows. The first inequality uses $Z(y)\ge d$ inside the interval in the equation at $Q$. The second is Jensen's inequality for the convex kernel tail. For the third integrate $-A_s=E_0\ge k(w)-k(w+2Q)$ from the edge. The function $e$ increases in each argument.
+
+\begin{samepage}
+\begin{lem}\label{localization}
+At every stationary point of the exponent we have $w>1$ and $s>2$.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+First, $\pi r\le9/8$. Indeed with $t=2Q$ we have
+$$\pi r\le\min\left(\frac{\pi}{2t},\frac1{1+t^2}+\frac{\arctan t}{\pi-2\arctan(t/2)}\right)$$
+by $p<1/4$, $c>Q/2$ and one substitution of the uniform resolvent bound into the equation at the opposite edge. The uniform bound is $1/(\pi-2\arctan Q)$ by iteration. For $t\le1$ the second entry is at most $1-t^2/2+t/2\le9/8$. For $1\le t\le4\pi/9$ it is at most $1/2+3/5$ since $\arctan t\le\pi/3$. Above this range use the first entry.
+
+Suppose $w\le1$. At a stationary point the equation $\lambda+v\nu=L$ yields
+$$R_+\left(1+(h-1)\frac{v}{1+v}\right)\le r(A-B)$$
+by keeping $(1+v)(\rho+\sigma)$ and bounding $(h-1)(\sigma+v\rho)$ below by $(h-1)v(\rho+\sigma)$. Now $R_+\ge k(w)$ and $A-B\le2wr$ by integration of $2R_-<2rA$. Thus $k(w)\le2wr^2$. This forces $w>3/4$ by $\pi r\le9/8$, and $Q<1$ by $r<1/(4Q)$.
+
+On this range $B>9/20$. Indeed
+$$B\ge\frac{2\arctan(1/(1+Q))}{\pi-\arctan(2Q)}>\frac9{20}$$
+since $40\arctan(1/(1+Q))-9(\pi-\arctan(2Q))$ decreases on $[0,1]$ by differentiation, and at $1$ it equals $31\arctan(1/2)-9\pi/2>0$ by $\arctan(1/2)>11/24$. For $Q\ge1/2$ we have $A<0.89$ since $e(1,3/4)=\arctan(21/53)/\pi>0.11$. This gives $\pi r(A-B)<1/2$, impossible. For $Q<1/2$ we have $M-1\ge3w/(4c)$ from $U_s=1-(\rho-\sigma)+(M-1)\sigma>3/4$. Hence $h-1>27/32$ by Lemma \ref{rootidentity}, and the same necessary inequality would give
+$$\frac12\left(1+\frac{27}{32}\frac9{29}\right)<\frac98\frac{11}{20}$$
+which is false. This proves $w>1$.
+
+Suppose next that $s\le2$, so $1<s\le2$ and $Q<s-1$. We have
+$$G_0\ge\frac{2d}{\pi(1+s^2)},\qquad E_0\ge\frac{4scd}{\pi(1+s^2)^2},\qquad M\ge\frac{s}{cAd}$$
+by convexity of $k$ on $[1,\infty)$, the first moment of the odd measure and $W(s)\ge s$. For the middle bound, the difference $k(s-y)-k(s+y)$ for $0\le y\le Q$ equals $4sy$ divided by
+$$\pi\Delta,\qquad \Delta=(1+(s-y)^2)(1+(s+y)^2)=(1+s^2)^2+y^2(2-2s^2+y^2)$$
+and $y\le s-1$ gives $\Delta\le(1+s^2)^2$. The last bound uses the oddness and positivity on the right half of $W$ in its integral equation.
+
+From $K=1$ we get $1>v^2+(1+Mv)\rho/p+3M\sigma/(4p)$. Using the $3$ bounds and $v\ge 2d g_0(1/s)/A$ yields
+$$1>\left(\frac{7d}{24A}\right)^2+\frac{8d}{45A}
+ +\frac{7d}{60A^3}\max\left(\frac{28}{11},\frac8{9Q}\right)+\frac{16}{75A^2}$$
+since $2g_0(1/2)>7/24$, $1/(\pi rc)>\max(28/11,8/(9Q))$ and both $s/(1+s^2)$ and $g_0(1/s)$ decrease for $s\ge1$.
+
+Here are the short rational comparisons to finish. For $Q\le0.19$ use $d\ge1,A\le1$ and $8/(9Q)\ge800/171$. For $0.19\le Q\le0.30$ use $d\ge11/10,A\le47/50$ and $8/(9Q)\ge80/27$. For $Q\ge0.30$ use $d\ge7/6,A\le47/50$ and $28/11$. The bounds follow from $g_0(0.38)>1/11$, $g_0(0.6)>1/7$ and $e(0.38,1)>0.06$. For the last one use $\tan(\pi e(t,1))=t(1+t)/(2+t+t^2)$ at $t=0.38$. All the arctangent bounds used here follow from $\arctan z\ge z-z^3/3$ and $\pi<22/7$. Substitution gives lower bounds greater than $1.02,1.02,1.01$, respectively, a contradiction in all $3$ cases.
+\end{proof}
+
+The point of the localization is that the even and odd columns both decay fast enough in $s$. We need their rates separately, since the current constraint introduces a factor of $M$.
+
+\begin{samepage}
+\begin{lem}\label{column_decay}
+For $s>2$, $s-Q>1$ put $T=s^2/(1+s^2)$. At fixed $Q$ we have
+$$-\frac{s(G_0)_s}{G_0}\ge2T,\qquad
+ -\frac{s(E_0)_s}{E_0}\ge4T-1,\qquad \frac{sG_0}{B}\ge T$$
+and also $W_s\le1$, $-c(G_0)_s\ge E_0$.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+Pair the kernels at $y,-y$ for $0\le y\le Q$. Their sum and difference are $2(1+s^2+y^2)/(\pi\Delta)$ and $4sy/(\pi\Delta)$ respectively. Since $s^2-y^2>3$,
+$$\frac{\Delta_s}{\Delta}-\frac{4s}{1+s^2}
+ =\frac{4sy^2(s^2-y^2-3)}{(1+s^2)\Delta}\ge0$$
+by direct calculation. Logarithmic differentiation of the $2$ numerators gives the first $2$ inequalities after integration against the positive measures on the right half. The first implies that $(1+s^2)G_0$ decreases, so
+$$B=\int_s^\infty G_0(t)\,dt\le(1+s^2)G_0(s)\arctan(1/s)$$
+which proves the third.
+
+On $(1,\infty)$ the derivative $k'$ increases and $k''$ decreases. Differentiate the equation for $W$ once and twice, pairing the terms at $y,-y$ by oddness of $W$. We obtain $W_s\le1$ and $W_{ss}\ge0$. Since $W_s=Z-cdG_0$ and $Z_s=-dE_0$, the last inequality follows.
+\end{proof}
+
+We now compare the positive terms of $K$ with the factors that decrease. This comparison is needed only at $K=1$.
+
+\begin{samepage}
+\begin{thm}\label{unimodal}
+For every $j>0$ the function $x\mapsto\theta(x,j)$ has exactly one critical point $x_{\min}(j)$. It is a nondegenerate minimum with $x_{\min}>x_*$. More precisely
+$$\theta_x<0\quad(0<x<x_{\min}),\qquad \theta_x>0\quad(x>x_{\min})$$
+and $x_{\min}$ depends real analytically on $j$.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Work at any critical point. By Lemmas \ref{localization} and \ref{column_decay}, $T>4/5$ and $Z(1-\rho)=W_s\le1$. Since $u=W/Z\ge s/Z$, the first identity for $h(1-\rho)$ in Lemma \ref{rootidentity} gives
+$$\frac{ch}{s}\ge\frac{u(1-\lambda)}{s(1-\rho)}\ge1-\lambda$$
+at this point. It follows at once that
+$$\frac{\dot v}{v}\ge\frac{h\rho}{v}+2p-\lambda
+ \ge T(1-\lambda)+2p-\lambda>0$$
+since $h\rho/v=chG_0/B$. In particular $\dot L/L\le1-p$.
+
+For the other factors use
+$$\begin{aligned}
+ \dot\rho&=(1-\lambda)\rho-\frac{c^2}{A}\left[(E_0)_s+h(G_0)_s\right]\\
+ \dot\sigma&=(1-2p-\lambda)\sigma-\frac{c^2}{A}\left[(G_0)_s+h(E_0)_s\right]
+\end{aligned}$$
+by the endpoint derivatives. Indeed $(R_\pm)_Q=2rR_\mp\mp(R_\pm)_s$ at fixed $s$, by translating with the corresponding endpoint and varying only the opposite one. Adding and subtracting, then using $\dot c/c=1-2p$ and $\dot A/A=\lambda-p$, gives the formulas. The column estimates therefore imply
+$$\frac{\dot\rho}{\rho}\ge(1+2T)(1-\lambda),\qquad
+  \frac{\dot\sigma}{\sigma}\ge 1+4T(1-\lambda)-2p$$
+where the extra $1$ in the second bound comes from $-c(G_0)_s\ge E_0$.
+
+The second lower bound exceeds the first by $1-2p+(2T-1)(1-\lambda)>0$. Thus the dotted logarithmic derivatives of $\rho/L$ and $\sigma^2/(L(1-\rho))$ exceed $2T(1-p)>2/5$. After multiplication by $Mv$ they are at least
+$$(1+3T)(1-\lambda)+2p-\lambda-3(1-p)>(3T-2)(1-p)+p>2/5$$
+since $\lambda<p$ and $T>4/5$. This handles the first part of $K$.
+
+In the second part the term containing $v$ satisfies the same bound since $\dot v>0$. For the term containing $M(1-L)$ the dotted logarithmic derivative is at least
+$$1+4T(1-\lambda)-2p-2(1-p)-\frac{1-p}{1-L}
+ \ge 4T(1-\lambda)-2>2/5$$
+using $L<p<1/4$. Adding with the positive terms as weights gives $\dot K>2K/5=2/5$. By Lemma \ref{rootidentity} we obtain the quantitative estimate
+$$\ddot\theta>\frac{2A^2(1-\rho)L}{5U_s}>0$$
+at every critical point. Hence $\theta_{xx}>0$ there since $\dot x\ne0$.
+
+A negative minimum is attained, since $\theta$ tends to $1/2$ at zero drop and to zero from below at infinity. The latter limit follows from $Q\to0$, $s\to\infty$ and $(A,B)\to(1,0)$. Between any $2$ strict minima there would be an interior maximum. Thus there is just one critical point. Its position relative to $x_*$ follows from the sign of $\theta$, and analyticity follows by the implicit function theorem.
+\end{proof}
+
+The occupied endpoint at the minimum also orders the currents. For this purpose we need a derivative in a second direction.
+
+\begin{samepage}
+\begin{cor}\label{minimumcurve}
+Let $Q_{\min}(j)$ be the occupied endpoint at the minimum. The map $j\mapsto Q_{\min}(j)$ is an increasing real analytic diffeomorphism of $(0,\infty)$ onto itself.
+\end{cor}
+\end{samepage}
+
+\begin{proof}
+At a stationary point keep $Q$ fixed this time and use $s\partial_s$ as derivative. Since $ch/s\ge1-\lambda$ and $h\sigma\le\lambda$, we have $s\sigma/c<1/3$. Thus the logarithmic derivatives of $\rho,\sigma,v$ are at most
+$$-2T+1/3,\qquad 1-4T+1/3,\qquad -T+1/3$$
+respectively by Lemma \ref{column_decay} and $A_s/A=-\sigma/c$. In particular $L$ increases. Also
+$$\frac{sM_s}{M}=\frac{s U_s}{u}\le\frac{1-\rho}{1-\lambda}<\frac43$$
+since $U_s=((1-\rho)^2-\sigma^2)/(1-\lambda)$ and $s/u\le1/(1-\rho)$. For $Mv\rho$ and $M\sigma$ the bounds are thus $2-3T$ and $8/3-4T$, both below $-2/5$. Expanding $K$ gives $sK_s<-2K/5=-2/5$.
+
+Put $f(Q,j)=\theta(x(Q,j),j)$ using the Bernoulli drop. At a critical point $f_{Qj}<0$ by Lemma \ref{rootidentity} and $j_s=nU_s>0$, whereas $f_{QQ}>0$ by the theorem. Thus $Q_{\min}'(j)>0$. For surjectivity fix $Q>0$ and vary $s$ from $Q$ to infinity. At $s=Q$ we have $h=1$, $v=1$, so $\lambda+v\nu-L>0$. At infinity $G_0,E_0=O(s^{-2})$ by the kernel integrals and $h=O(s)$, so the expression tends to $-p$. Its zero gives a current with $Q_{\min}=Q$.
+\end{proof}
+
+We can now use the strength of the most singular peak alone, even if its location is unknown. Put
+$$\zeta(j)=-\theta(x_{\min}(j),j)$$
+assuming access to the full supersonic branch.
+
+\begin{samepage}
+\begin{thm}\label{best}
+The function $\zeta$ is an increasing real analytic diffeomorphism of $(0,\infty)$ onto $(0,1/2)$. We have
+$$\zeta'(j)=\frac{AE_0+BG_0}{n U_s}>0$$
+at the minimizing state. In the signed coordinate
+$$y=\operatorname{sgn}(x-x_{\min}(j))\sqrt{\theta(x,j)+\zeta(j)}$$
+the particle branch is given by $-\sqrt{1/2+\zeta(j)}<y<\sqrt{\zeta(j)}$, with $\theta=y^2-\zeta(j)$. The change $(x,j)\mapsto(y,j)$ is an analytic diffeomorphism onto this region.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Use $\zeta(j)=-f(Q_{\min}(j),j)$ as in the preceding proof. The derivative in $Q$ vanishes, and at fixed $Q$ we have $\theta_s=-AE_0-BG_0$ and $j_s=nU_s$, proving the formula. As $j\downarrow0$, $q\to0$, so $A\ge1/d(q)\to1$ and $\zeta\to0$. For fixed $Q>0$ the state becomes supersonic as $j\to\infty$ and $s\to\infty$, giving
+$$\liminf_{j\to\infty}\zeta(j)\ge\frac{1-d(Q)^{-2}}2$$
+by comparison with this state. Taking $Q\to\infty$ gives the other endpoint. Finally $\theta+\zeta$ factors near the minimum as $(x-x_{\min})^2$ times a strictly positive analytic function, by Taylor expansion and nondegeneracy. Thus $y_x>0$ there as well as off the minimum, and the range follows from the endpoint values of $\theta$.
+\end{proof}
+
+For $-\zeta(j)<\theta<0$ this coordinate distinguishes the $2$ possible positions at that exponent. On the other hand a finite cusp exponent determines a unique drop, and the corresponding level curve can be followed using the occupied endpoint.
+
+\section{Recovering the coupling and current}
+
+How does the position of the spectral transition change if we send more atoms through the guide? It is useful to measure the drop in units of $Sj^{2/3}$, the scale of the sonic Bernoulli energy at large current. The comparison works for a family of curves, including the symmetric cusp.
+
+Parametrize states by $Q$, writing $u(Q)=U(Q+w(Q);Q)$ with $w(Q)>0$ differentiable. Set
+$$j(Q)=n(Q)u(Q),\qquad \xi(j)=\mu_{\rm ch}(Q)+u(Q)^2/2-C_h(j)$$
+when $j$ has positive derivative. We are particularly interested in $w=w_*$ and $\xi=x_*$. In all these formulas $q$ is the sonic rapidity for the current $j$, so both $Q$ and $q$ vary, with $Q<q$.
+
+We record the level curves that can be used for this comparison.
+
+\begin{samepage}
+\begin{prop}\label{positivelevels}
+For every fixed $0\le\theta_0<1/2$ the level $\theta=\theta_0$ is given by an analytic displacement $w=w(Q)$ on $Q>0$, with $w'<0$ and $j'>0$. Its currents run from zero to infinity.
+\end{prop}
+\end{samepage}
+
+\begin{proof}
+At fixed $Q$ the sum of squares decreases from $2$ to $1/d^2<1$, giving existence and analyticity. For the displacement use the endpoint derivatives at fixed $w$, namely $A_Q=2R_- -2rA$ and $B_Q=2rB-2R_-$. They give
+$$\left.\partial_Q\theta\right|_w=2(A-B)[R_- -r(A+B)]<0$$
+since $R_-<rA$. As $\theta_w<0$, implicit differentiation gives $w'<0$. At fixed $j$, the level is before or at the logarithm and $\theta_Q|_j>0$ by Theorem \ref{unimodal}. Since $\theta_j|_Q<0$, we have $j'>0$ on the level. Now $nc<j\le j_*(Q)$ gives both endpoint limits.
+\end{proof}
+
+All these cusps therefore give well-defined positions in drop, in decreasing order of their exponents. A different family of levels is obtained by keeping the Fourier phase fixed.
+
+\begin{samepage}
+\begin{lem}\label{declevels}
+For each fixed phase $-\pi/4<\phi_0<\pi/4$, there is a unique analytic displacement $w=w(Q)>0$ on $Q>0$. We have $w'<0$ and $j'>0$, with $j$ running from zero to infinity.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+A phase level is the equation $G=zY=AB=g_0$, where $g_0=1/2+2\phi_0/\pi$. At fixed $Q$ the product decreases from $1$ to zero with negative derivative in $s$. Differentiating $A,B$ at fixed $w$ gives
+$$\left.\partial_Q A\right|_w=2R_- -2rA,\qquad
+\left.\partial_Q B\right|_w=-2R_-+2rB$$
+by the endpoint identities. Thus $\partial_Q G|_w=-2R_-(A-B)<0$. Implicit differentiation gives $w'<0$. In the coordinates $Q,j$ we have $G_j|_Q<0$ by increase of $s$ and $G_Q|_j>0$ by Proposition \ref{twopoints}. This gives $j'>0$ on the level. As $Q\downarrow0$, $s\to\cot(\pi g_0/2)$ by the small interval limit of the product in Section 4, so $j\to0$. At infinity use $j>nc$.
+\end{proof}
+
+We give a comparison for any curve satisfying these derivative conditions. The point is to keep track of the sonic sound speed at the moving current. A bound for the speed at the critical state alone loses precision as $M$ decreases to $1$.
+
+\begin{samepage}
+\begin{lem}\label{speedbound}
+Suppose $w'\le0$. Write $v=du/dQ$, $M=u/c(Q)$ and $a_h=c'(q)$. Then $v<1$ and
+$$v<a_h+(1-a_h)(M-1)/2$$
+whenever $1<M<2$.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+Put $t=M-1$, $p=(1-\alpha)/2$, $p_h=(1-a_h)/2$ and $p_-=2cR_-/A$. The endpoint comparison of \cite[Section 3]{IV} and the velocity formula give
+$$p(1-t/2)\le p_-<p<1/4,\qquad
+\left.\partial_Q U(Q+w;Q)\right|_w=1-(2+t)p_-$$
+on the exterior. Thus $v\le 1-(2+t)p_-<1$ by $U_s>0$. Also $p/\sqrt{nc}$ is strictly decreasing with $Q$ by \cite[Lemma 4.1]{III}. Since $n(q)c(q)=M n(Q)c(Q)$ this implies
+$$p_h<p\sqrt M\le p(1+t/2)$$
+and for $0<t<1$ we get $v\le1-2p(1-t^2/4)<1-2p_h(1-t/2)$. This is the asserted bound.
+\end{proof}
+
+The comparison with the sonic derivative uses the decrease of $c'$ on $[Q,q]$ and the bounds $1/2<a_h<1$. The upper endpoint would give a linear sound law in the density, and the lower one a square root.
+
+\begin{samepage}
+\begin{thm}\label{dropgrowth}
+On any curve with $w'\le0$ and $j'>0$ we have
+$$\frac{j\xi'(j)}{\xi(j)}<\frac23<\frac{j C_h'(j)}{C_h(j)}$$
+at every point. In particular $x_*(j)/j^{2/3}$ and $x_*(j)/C_h(j)$ are decreasing analytic diffeomorphisms of $(0,\infty)$ onto itself.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Write $c=c(Q)$ and $c_h=c(q)$. Since $dj/dQ=n(M+v)>0$ and $jC_h'(j)=c_h^2$, differentiation gives
+$$j\xi'=c^2\frac{M(1+Mv)}{M+v}-c_h^2$$
+with $v$ as in Lemma \ref{speedbound}. Subtracting twice the drop from $3$ times this derivative gives
+$$\frac{3j\xi'-2\xi}{c^2}
+=\frac{(M^2-1)(2v-M)}{M+v}
+-\frac{2}{c^2}\left(c_h^2-c^2-\int_Q^q c(y)\,dy\right)$$
+by the Bernoulli formula. The bracket is positive since $c'>1/2$. This proves the claim for $2v\le M$.
+
+Otherwise $1<M<2$. Put $t=M-1$ and $a_h=c'(q)$. The first fraction increases with $v$. Substituting its upper bound from Lemma \ref{speedbound}, we find that this fraction is less than
+$$\frac{t[2(2a_h-1)-t-a_h t^2]}{1+a_h+(3-a_h)t/2}
+<\frac{2(2a_h-1)}{1+a_h}t(1-t/3)$$
+since $0<2a_h-1<1$. To estimate the subtracted term use $c'(y)\ge a_h$ on $[Q,q]$. Integration gives
+$$\frac{2}{c^2}\left(c_h^2-c^2-\int_Q^q c(y)\,dy\right)
+\ge(2-1/a_h)\left(\frac{c_h^2}{c^2}-1\right)$$
+and $c_h^2/c^2\ge M^e$ with $e=2a_h/(1+a_h)$ by integration of $d\log c/d\log(nc)=\alpha/(1+\alpha)$. Since $2/3<e<1$,
+$$M^e-1\ge et M^{e-1}\ge et(1-t/3)$$
+by the tangent bound for the convex power $M^{e-1}$. This gives exactly the lower bound required to make the difference negative.
+
+Finally $C_h<3c_h^2/2$ proves the other comparison. For the ranges use $x_*\sim1/(2\pi^4j^2)$ at zero and $x_*\to x_\infty>0$ at infinity, together with $C_h\sim\pi j$ and $C_h\sim3j^{2/3}/2$ at the respective ends by \cite{IV,III}.
+\end{proof}
+
+Put $\chi(j)=jx_*'(j)/x_*(j)$. If the physical current $J$ is known, the single observation of $D_*$ determines $g$. Indeed $D_*=Sx_*(\hbar J/S)$ has logarithmic derivative $2(1-\chi)>2/3$ in $g$. This bound implies that the range is $(0,\infty)$ and gives the error estimate
+$$\left|\log\frac{g_2}{g_1}\right|\le\frac32\left|\log\frac{D_{*2}}{D_{*1}}\right|$$
+for any $2$ observations at the same current.
+
+Suppose now that both $g$ and $J$ are unknown. Imagine locating the transition, reading the drop $D_*$ there and measuring the turning frequency at some known drop $D_0>0$ on the supersonic side. These observations can be made at the same point. They can also be made far apart if, for example, the frequency at the transition is too low to measure.
+
+Use the dimensionless particle depth $\mathcal B$ and put
+$$F(x,j)=\frac{\mathcal B(x,j)}x,\qquad z=\mathcal B_x=Z(s;Q),\qquad N(x,j)=\frac{\mathcal B_j}{xz-\mathcal B}$$
+for $x>0$. Strict concavity gives $z_x<0$, $F_x<0$ and $1<z<F<d_h$, where $d_h=Z(q;q)$. We use the particle result of \cite[Sections 9-11]{III} in the form
+$$N_x>0,\qquad \lim_{x\downarrow0}jN=-\infty,\qquad \lim_{x\to\infty}jN=-\frac{c_h^2}{C_h}$$
+at each $j>0$. The strict sign here uses the integral equation estimates and the computer assisted proof in \cite{III}.
+
+There is a short way of seeing why a single location suffices. Along the critical curve, even the slope of the graph of turning energy against drop separates the currents.
+
+\begin{samepage}
+\begin{prop}\label{criticslope}
+Both $z(x_*(j),j)$ and $F(x_*(j),j)$ are increasing analytic diffeomorphisms from $(0,\infty)$ onto $(1,\infty)$.
+\end{prop}
+\end{samepage}
+
+\begin{proof}
+At fixed $w>0$, the total derivative of $Z(Q+w;Q)$ with respect to $Q$ is $2dR_->0$. Its derivative in $w$ is $d(R_- - R_+)<0$. Since $w_*$ decreases and the critical current increases with strictly positive derivative, the critical slope has positive derivative in $j$. It tends to $1$ at zero by $z<d_h$, and to infinity because $A^2+B^2=1$ and $A>B$ imply $z>d/\sqrt2$ at criticality.
+
+Now use $z,j$ as coordinates. From $F_j=xF_xN$ and $z=F+xF_x$ we get
+$$z_j=xz_x N+x^2F_x N_x,\qquad \left.\frac{\partial F}{\partial j}\right|_z=-\frac{x^2 F_x^2 N_x}{z_x}>0$$
+by direct differentiation. Also $\partial F/\partial z=F_x/z_x>0$ at fixed $j$. Thus $F$ increases with positive derivative along the critical curve, with the claimed range by $z<F<d_h$.
+\end{proof}
+
+In physical units the slope just used is $dB_{\rm I}/dD$. It can be measured by dividing $2$ spatial derivatives wherever the derivative of the drop is nonzero. A frequency reading alone, together with the critical drop, avoids taking either derivative.
+
+\begin{samepage}
+\begin{thm}\label{onefrequency}
+For every $\lambda>0$ the function
+$$R_\lambda(j)=F(\lambda x_*(j),j)$$
+is an increasing analytic diffeomorphism of $(0,\infty)$ onto $(1,\infty)$. At fixed mass and any fixed $D_0>0$ the physical map
+$$(g,J)\longmapsto (D_*,B_{\rm I}(D_0))$$
+is an analytic diffeomorphism of the positive quadrant onto $D_*>0$, $B_{\rm I}(D_0)>D_0$.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+At $x=\lambda x_*(j)$ we have
+$$\frac{d\log R_\lambda}{d\log j}=\left(\frac{xz}{\mathcal B}-1\right)(\chi+jN)>0$$
+since the first factor is negative and $jN<-c_h^2/C_h<-2/3$ by the particle result and Theorem \ref{dropgrowth}. The upper bound $d_h$ gives the limit at zero. At infinity use
+$$R_\lambda(j)\ge\min(1,1/\lambda)R_1(j)$$
+by the decrease of $F$ and the increase of $\mathcal B$ in $x$. Proposition \ref{criticslope} now gives the range.
+
+For the physical inverse set $\lambda=D_0/D_*$ and use
+$$R_\lambda(j)=\frac{B_{\rm I}(D_0)}{D_0},\qquad S=\frac{D_*}{x_*(j)},\qquad g=\hbar\sqrt{S/m},\qquad J=\frac{jS}{\hbar}$$
+in the indicated order. These operations are analytic in both data by the strict derivative, including when $D_0=D_*$.
+\end{proof}
+
+The size of the dimensionless ratio gives a first indication of the accuracy required. At small current $R_\lambda$ lies extremely close to its lower bound. More precisely,
+$$R_\lambda(j)-1\sim\frac{2\pi^5}{\lambda}j^3\qquad(j\downarrow0)$$
+because $\mathcal B-x=2j\arctan\sqrt{2x}+O(j^{3/2})$ uniformly in $x$ by \cite{III}, and $x=\lambda x_*(j)\sim\lambda/(2\pi^4j^2)$. At large current put $\nu=\sqrt{8x/3}$ and $\mathcal F(\nu)=3(\nu T(w)-I(w))/4$, with $\Psi(w)=\nu$. Then
+$$R_\lambda(j)\sim\sqrt\pi j^{1/6}\frac{\mathcal F(4b_0\sqrt\lambda/3)}{\lambda x_\infty}\qquad(j\to\infty)$$
+by the particle profile of \cite[Section 8]{III}, since $\mathcal B/d_h\sim\mathcal F(\nu)$, $d_h\sim\sqrt\pi j^{1/6}$ and $x\to\lambda x_\infty$.
+
+For error propagation we distinguish a prescribed $D_0$ from a prescribed ratio $D_0/D_*$. Put $m_1=xz/\mathcal B-1$ and $\eta=m_1(\chi+jN)$ at $x=D_0/S$. The differential of the inverse is
+$$\begin{aligned}
+ \eta\,d\log j&=d\log B_{\rm I}(D_0)-(1+m_1)d\log D_0+m_1\,d\log D_*\\
+ 2\,d\log g&=d\log D_*-\chi\,d\log j\\
+ d\log J&=d\log D_*+(1-\chi)d\log j
+\end{aligned}$$
+by logarithmic differentiation. Can we choose the place of the second reading to cancel the first order effect of an error in locating the transition?
+
+\begin{samepage}
+\begin{thm}\label{robustreading}
+For each $j>0$ there is exactly one drop $D_0=Sx_{\rm r}(j)$ at which the recovered current has zero derivative in $D_*$ with $D_0$ and $B_{\rm I}(D_0)$ held fixed. The function $x_{\rm r}$ is analytic and satisfies
+$$x_{\rm r}(j)\sim\frac{9}{32\pi j}\quad(j\downarrow0),\qquad x_{\rm r}(j)\to x_{\rm r\infty}>x_\infty\quad(j\to\infty)$$
+so this reading lies before the spectral transition at small current and beyond it at large current, in order of increasing drop.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+With the $2$ quantities fixed as stated, the derivatives are
+$$\frac{d\log J}{d\log D_*}=\frac{1+jN}{\chi+jN},\qquad \frac{d\log g}{d\log D_*}=\frac{jN}{2(\chi+jN)}$$
+by the preceding formulas. Since $c_h^2<C_h$ by $c'<1$, strict increase and the limits of $N$ give a unique simple solution of $jN=-1$. This proves existence, uniqueness and analyticity. The coupling always has positive derivative.
+
+For a useful equation at the root, put $E(s)=uP(s)-\mathcal B$. Using $\mathcal B_j=(c_h^2/j)z-\pi Y$ and $\pi jY=u(uz-P)$ from \cite{III}, the equation becomes
+$$0=j\mathcal B_j+xz-\mathcal B=(x+c_h^2-u^2)z+E(s)$$
+with all quantities evaluated at the particle turn.
+
+At small current, $q\sim\sqrt{\pi j}$ and $d_h=1+2q/\pi+O(q^2)$ by one iteration of the integral equation. Thus $C_h'=\pi/d_h^2=\pi-4\sqrt{\pi j}+o(\sqrt j)$ and
+$$C_h-c_h^2\sim\frac{4\sqrt\pi}3 j^{3/2}$$
+by integration and $c_h^2=jC_h'$. Test the equation at $x=l/j$ for a fixed $l>0$. Then $u\sim\sqrt{2l/j}$ since $0\le\mu_{\rm ch}(Q)\le C_h$. Write $k(t)=1/(\pi(1+t^2))$ and $\tau(t)=1/2-\arctan(t)/\pi$. The particle identities in \cite[Section 5]{III} give
+$$\begin{aligned}
+ s-u&=\int_{-Q}^Q k(s-y)(uZ(y)-W(y))\,dy\\
+ E(s)&=s^2/2-\mu_{\rm ch}(Q)-\int_{-Q}^Q \tau(s-y)W(y)\,dy
+\end{aligned}$$
+where $uZ-W>0$ on the interval and has integral $2\pi j$. Hence $0<s-u\le 2j$ and $k(s-y)\sim1/(\pi u^2)$ uniformly there. We obtain
+$$s-u\sim 2j/u^2,\qquad z-1\sim 2j/u^3,\qquad E(s)=s^2/2-\mu_{\rm ch}(Q)+o(j/u)$$
+by the equation for $Z$, $n=j/u$ and $|W|\le cZ$ with $c/u\to0$. Substituting these estimates, the right hand side of the root equation is
+$$c_h^2-C_h+\frac{s^2-u^2}2+(x+c_h^2-u^2)(z-1)+o(j/u)=j^{3/2}\left(\frac1{\sqrt{2l}}-\frac{4\sqrt\pi}3+o(1)\right)$$
+as $j\downarrow0$. Taking $l$ on either side of $9/(32\pi)$ brackets the unique root.
+
+For large current put $e(\nu)=\mathcal F(\nu)/(2xH(w))$, with $\Psi(w)=\nu=\sqrt{8x/3}$. By \cite[Sections 8 and 10]{III} we have
+$$-\frac1{jN(x,j)}\to 6\left(1-\frac1{2e(\nu)}\right)$$
+at each fixed $x>0$, and $e$ increases strictly from $1/2$ to $2/3$. Thus the limit $x_{\rm r\infty}$ is specified by $e(\nu)=3/5$, again by bracketing.
+
+To compare with the transition, use $e=1-I(w)H(w)/T(w)^2$. The profile $H$ is convex on the positive half-line. Indeed from $H(w)=\int_0^\infty k(w+y)H(-y)\,dy$ one gets
+$$H''(w)=-k'(w)-\int_0^\infty k'(w+y)\frac{d}{dy}H(-y)\,dy>0$$
+by integration by parts, monotonicity of $H$ and $H(-y)=O(1+\sqrt y)$ from \cite{II}. Hence $T(w)\le w(1+H(w))/2$ by the chord bound, while concavity of $T$ gives $I(w)\ge wT(w)/2$. At $x=x_\infty$ we have $H(w)=1/\sqrt2$, so
+$$e(\nu)\le\frac1{1+H(w)}=\frac1{1+1/\sqrt2}<\frac35$$
+which proves the strict ordering.
+\end{proof}
+
+The cancellation concerns only the error in the critical drop. An error in the frequency itself always affects the recovered current, with logarithmic coefficient $(1-\chi)/\eta>0$ at fixed drops.
+
+We can estimate the limiting location of this reading by solving $2T(w)^2=5I(w)H(w)$ and using $x_{\rm r\infty}=3\Psi(w)^2/8$. Numerically we get
+$$w\simeq1.50439,\qquad x_{\rm r\infty}\simeq1.65224,\qquad x_{\rm r\infty}/x_\infty\simeq7.08322$$
+so the limiting ratio of the physical drops is slightly above $7$.
+
+Theorem \ref{dropgrowth} bounds $\chi$ by $2/3$. At the logarithmic level we expect a stronger inequality.
+
+\begin{samepage}
+\begin{conjecture}\label{decdrop}
+The dimensionless drop $x_*(j)$ at the logarithmic transition satisfies $x_*'(j)<0$ for every $j>0$.
+\end{conjecture}
+\end{samepage}
+
+There is an immediate consequence for a known physical current. Since the logarithmic derivative of $D_*$ in $g$ is $2(1-\chi)$, the conjecture would improve the factor $3/2$ in the error estimate to $1/2$.
+
+We can prove the sign for all sufficiently small $j$. On the transition curve $Q\to0$, $s\to\infty$ as $j\downarrow0$, by the small interval limit of the charges at bounded $s$. Put $v=1/s^2$. The expressions $A^2+B^2$ and $U(s)/s$ are analytic in $(Q,v)$ near zero. To see this, rescale the occupied interval to $[-1,1]$ in the integral equations. The kernels at the exterior point have convergent power series in $1/s$ with coefficients analytic in $Q$. By parity, $Z(s)$ and $W(s)/s$ have even series. For $B$ integrate the resolvent columns from $s$ to infinity. The resulting kernel is $\arctan(1/(s-y))/\pi$ against the symmetric measure of Section 4, so only odd powers occur.
+
+In particular $d=1+2Q/\pi+O(Q^2)$, $Z(s)=1+O(Qv)$ and $B=2d/(\pi s)+O(s^{-3})$. Hence
+$$A^2+B^2=1-4Q/\pi+4v/\pi^2+O((Q+v)^2)$$
+near the origin. On the level $A^2+B^2=1$ the implicit function theorem gives $v=\pi Q+O(Q^2)$ analytically. It follows that
+$$j^2=\frac{n^2}{v}\left(\frac{U(s)}s\right)^2=\frac{Q}{\pi^3}+O(Q^2)$$
+is analytic in $Q$ with analytic inverse. The sonic endpoint $q$ is analytic in $\sqrt j$ near zero since $n(q)c(q)=q^2/\pi+O(q^3)$. Thus $j^2x_*$ is analytic in $\sqrt j$ at zero by the Bernoulli formula, with value $1/(2\pi^4)$. Logarithmic differentiation gives $\chi\to-2$, as claimed.
+
+At the $29$ currents $j=10^{-3+i/4}$, $i=0,\ldots,28$, implicit differentiation of the level equation gives numerical values of $\chi$ ranging from $-1.99960$ to $-0.00385$. These calculations leave the global sign open.
+
+\section{Spatial averages}
+
+The turn moves with the gas. Neighboring points in a guide therefore give spectra with different origins of energy. We can add the readings at a common frequency, or, if we have access to the individual spectra, translate them first. Even a small translation can matter when a peak is narrow.
+
+We work in the energy unit $S=1$ on a compact interval of a smooth supersonic branch. At each $X$ take the thermodynamic spectrum of the uniform gas at the local density and speed. For momentum magnitude $p>0$ against the flow let $\mathcal S_X(p,dE)$ denote the rest frame density spectrum. With a smooth momentum window $W_0\ge0$ and a smooth cutoff $\chi_0$ equal to $1$ near zero, define
+$$v=\varepsilon+B_{\rm I}(X),\qquad I_X(v)=\chi_0(v)\int W_0(p)\mathcal S_X(p,v+u(X)p-B_{\rm I}(X))\,dp$$
+in the sense of measures. Thus $\varepsilon$ is the signed laboratory energy. For a reading at $\varepsilon=-hf$, increasing the positive frequency $f$ decreases $v$. Take the interval short enough to use common windows supported sufficiently close to the particle turn and to zero, respectively, with $W_0$ positive at every turning momentum.
+
+We recall the uniform estimate needed when the gas varies. Write $a,b$ for the chiral exponents at the turn, with $0<b<a$ and $\sqrt a+\sqrt b<1$, and put
+$$\theta=\frac12-\mu_*=a+b-\frac12,\qquad \phi=\pi(\theta/2-b),\qquad c_\pm=\cos(\phi\mp\pi\theta/2)$$
+at each $X$. In particular $c_-=\sin(\pi a)$ and $c_+=\cos(\pi b)$ are strictly positive. The $2$ coefficients agree when $\theta=0$.
+
+\begin{samepage}
+\begin{lem}\label{uniformpeak}
+The transform $J_X(t)=\int e^{-itv}I_X(v)\,dv$ satisfies, for $t\ge1$,
+$$J_X(t)=\mathcal D(X)e^{i\phi}t^{-1-\theta}+r_X(t),\qquad r_X^{(k)}(t)=O_{k,\eta}(t^{-2-\theta-k+\eta})$$
+uniformly for each integer $k\ge0$ and $\eta>0$. Here $\mathcal D$ is smooth and positive. For small $v\ne0$ the density is
+$$I_X(v)=F(X)+\frac{\mathcal D(X)}{\pi}\left[\frac{\cos\phi}{\theta}+\Gamma(-\theta)c_\pm |v|^\theta\right]+O(|v|^{\theta+1/4})$$
+with the sign of $v$, a bounded common term $F$ and the bracket continued across $\theta=0$.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+The time estimate, locally uniform in $n,u$, is \cite[Theorem 11.1]{IV}. We explain how the constants can be chosen along the guide and why the leading amplitude is smooth. We only differentiate the remainder in time.
+
+Work in a small compact neighborhood of a state with $n>0,u>c$. The turning rapidity $s$ stays separated from $Q$, and $a,b,u-c,E_{\rm I}''(p_t)$ have positive lower bounds. In \cite[Lemma 11.2]{IV} the energy comparison constant is $(1+2n)^{-2}$, so a common compact energy and momentum range gives a common bounded interval of counting coordinates. The contraction in the counting equations is uniform by the strict row bound on a thin complex neighborhood. Thus the moment radii and smooth kernel bounds of \cite[Lemmas 11.2-11.3]{IV} can be chosen independently of the state in this neighborhood. Lemma 11.4 there and Fourier expansion in the moments give a common local mass bound. Indeed at zero test phase the majorant for the Fourier indices $m_l$ of finite support has the form
+$$C\left(2+\sum_l |m_l|\right)^C\prod_{m_l\ne0} C_r e^{-\tau l}|m_l|^{-r}$$
+with fixed $\tau>0$, summable for large $r$ by the convergence of $\sum_{l\ge1}e^{-\tau l}$. Weak measurability follows by taking the limit of the finite box sums on smooth tests.
+
+The marked site estimate and integrations by parts in \cite[Lemmas 11.6-11.7]{IV} are uniform for these bounded smooth families. In Lemma 11.8 there the loss $\eta$ in the time estimate at derivative order $k$ allows common choices $0<e<\min(a,b,1/4)$ and $0<\delta<1/3$ with $2e+\delta(3+\theta+k)<\eta$. These arguments allow translated energy cutoffs with common support bounds and bounded derivatives, equal to one on a common neighborhood of zero. A finite cover gives the uniform estimate along our interval.
+
+Write $\mathcal B_{\rm ff}(Q,s)$ for the factor denoted by $B_0(P(s))$ in \cite[Theorem 9.3]{IV}. The amplitude is
+$$\mathcal D=2\pi^{3/2}W_0(p_t)\mathcal B_{\rm ff}(Q,s)
+ \sqrt{2/E_{\rm I}''(p_t)}\,(u-c)^{-a}(u+c)^{-b}$$
+by \cite[Lemma 10.3]{IV}. The regular determinant part of $\mathcal B_{\rm ff}$ is jointly real analytic in $Q,s$ by \cite[Lemma 9.2]{IV}. For the remaining product use the counting coordinate $\xi$ with $\xi(-Q)=0$ and $\xi'=Z/(2\pi n)$. The limiting shift in that coordinate is
+$$f(t)=\int_Q^s R(\xi^{-1}(t),y)\,dy,\qquad 0\le t\le1$$
+by \cite[Lemma 9.1]{IV}. It is jointly analytic by rescaling the integral equations and inverting $\xi$. Its real range stays in a compact subinterval of $(0,1)$, so locally $|f|\le r_0<1$ also for complex parameters. The endpoint subtractions and divided differences in the proof of Theorem 9.3 there are then regular integrals on fixed domains. The remaining endpoint series converge normally. Indeed for $|v|\le r_0$ we have
+$$-\sum_{l\ge j}\log(1-v^2/l^2)-v^2/j=O(j^{-2}),\qquad
+ j\left(\operatorname{arctanh}(v/j)-v/j\right)=O(j^{-2})$$
+by power series and $\sum_{l\ge j}l^{-2}=1/j+O(j^{-2})$. The isolated particle stays a positive distance from the endpoint in counting coordinates, and the gamma factors are regular. Thus $\mathcal B_{\rm ff}$ is jointly real analytic in $Q,s$. The amplitude $\mathcal D$ is therefore smooth along the guide.
+
+For the inversion, $J_X(-t)=\overline{J_X(t)}$ and $J_X$ is uniformly bounded for $|t|\le1$ by the mass bound. Since $\theta>-1/2$, the transform is square integrable. The low frequencies in $t$ and the remainder contribute their value at zero up to an error bounded by a constant times
+$$|v|+\int_1^\infty \min(2,t|v|)t^{-2-\theta+1/4}\,dt$$
+by the time estimate. This is $O(|v|^{\theta+1/4})$ uniformly, by using $\min(2,x)\le2x^{\max(0,\theta+1/4)}$ for $x>0$. For the leading term we have
+$$\int_1^\infty e^{itv}t^{-1-\theta}\,dt=\frac1\theta+\Gamma(-\theta)e^{\mp i\pi\theta/2}|v|^\theta+O(|v|)$$
+for the respective signs. Indeed for $\theta<0$ subtract the integral on $(0,1)$ from the damped gamma integral and let the damping vanish. Removing $1$ from the exponential on $(0,1)$ gives an analytic remainder for $\theta<1$ and the uniform error above. Continuation and taking the real part after multiplication by $\mathcal D e^{i\phi}/\pi$ give the result.
+\end{proof}
+
+Near the transition it is convenient to cancel the poles before averaging. In the averaging formulas $A,H$ denote spectral coefficients in place of the charge and edge profile. Put
+$$A=\frac{\mathcal D}\pi\Gamma(1-\theta)c_-,\qquad \rho=\frac{c_+}{c_-},\qquad H=\frac{1-\rho}{\theta}$$
+with $H=\pi\tan(\pi b)$ at $\theta=0$, since $\rho=\cos(\pi\theta)-\sin(\pi\theta)\cot(\pi a)$. The expansion becomes
+$$I_X(v)=G_0(X)+A(X)\left[\frac{1-|v|^\theta}{\theta}+H(X)1_{v>0}|v|^\theta\right]+O(|v|^{\theta+1/4})$$
+with $G_0$ bounded. Indeed $G_0-F=(\mathcal D\cos\phi/\pi-A)/\theta$ has a removable singularity. At zero exponent the quotient inside the bracket is $-\log|v|$. The step on the positive side survives even though the 2 logarithmic coefficients agree.
+
+For a bin of half width $\sigma$ use the notation
+$$I_X^\sigma(v)=\frac1{2\sigma}\int_{-\sigma}^\sigma I_X(v+y)\,dy$$
+with $v$ measured from the local turn. Let $K\ge0$ be integrable on $[-1,1]$ with integral $1$ and set $Y=X+\ell z$. We compare the averages
+$$\begin{aligned}
+ P_{\ell\sigma}(X,v)&=\int_{-1}^1 K(z) I_Y^\sigma(v+B_{\rm I}(Y)-B_{\rm I}(X))\,dz\\
+ Q_{\ell\sigma}(X,v)&=\int_{-1}^1 K(z) I_Y^\sigma(v)\,dz
+\end{aligned}$$
+at a common laboratory energy in the first case and a common offset in the second. These formulas define an incoherent local equilibrium model. They require separate local spectra for the second operation. Neither operation includes propagation from a driven source or phase relations between different positions.
+
+Take a transverse crossing $X_*$, so $\theta(X_*)=0$, $\theta'(X_*)\ne0$ and $B_{\rm I}'(X_*)\ne0$. Use a star on $A,H$ for evaluation there. Write
+$$\Lambda=\log(1/\sigma),\qquad g_1(s)=\frac{1-e^{-s}}s,\qquad \mathcal F(\xi)=\frac12\int_{-1}^1\left[-\log|\xi+y|+H_*1_{\xi+y>0}\right]dy$$
+with $g_1(0)=1$. This profile retains the step in signed energy.
+
+\begin{samepage}
+\begin{thm}\label{spatialcross}
+Let $\sigma\downarrow0$, $X\to X_*$ and $\Lambda\theta(X)\to\lambda\in\mathbb R$. For $T=P_{\ell\sigma}$ assume $B_{\rm I}'(X_*)\ell/\sigma\to d$ finite and put $s(z)=\lambda$. For $T=Q_{\ell\sigma}$ assume $\theta'(X_*)\ell \Lambda\to r$ finite and put $s(z)=\lambda+rz$, $d=0$. Then
+$$\begin{aligned}
+ \frac{T(X,\sigma\xi)}\Lambda&\longrightarrow A_*\int_{-1}^1 K(z)g_1(s(z))\,dz\\
+ T(X,\sigma\xi)-T(X,0)&\longrightarrow A_*\int_{-1}^1 K(z)e^{-s(z)}[\mathcal F(\xi+dz)-\mathcal F(dz)]\,dz
+\end{aligned}$$
+locally uniformly in $\xi$.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+In the first case $\ell=O(\sigma)$, so $\Lambda\theta(Y)\to\lambda$ and the shift in bin units tends to $dz$, uniformly in $z$. In the second case $\ell=O(1/\Lambda)$, so $\Lambda\theta(Y)\to\lambda+rz$ uniformly and the shift is zero. At $v=\sigma y$ write the first quotient in the expansion as
+$$\frac{1-|\sigma y|^\theta}{\theta}=\Lambda g_1(\Lambda\theta)-e^{-\Lambda\theta}\frac{|y|^\theta-1}{\theta}$$
+using $\theta=\theta(Y)$. The last quotient tends to $\log|y|$ in local $L^1$, uniformly in $z$. For $|\theta|<1/8$ a majorant near zero is $|y|^{-1/8}|\log|y||$ by the mean value theorem. The step term after removing $e^{-\Lambda\theta}$ tends in the same sense to $H_*1_{y>0}$. The error in the expansion tends to zero locally uniformly after binning.
+
+A local $L^1$ error bounds all translated bin errors on compact intervals. The limiting bin integral is continuous under translation. The first term above gives the height after division by $\Lambda$. It cancels with the bounded background in the difference of 2 readings at the same $X,\ell,\sigma$. Integration against $K$ proves the formulas.
+\end{proof}
+
+At a common frequency we can thus see motion of the turn across a bin while the exponent is effectively constant throughout the probe. Translating first lets us increase the width from order $\sigma$ to order $1/\Lambda$ and see different exponents in the same average. For instance, for $K=1/2$ the contrast of the translated spectra is multiplied by $\sinh(r)/r$ relative to its value at $r=0$.
+
+There is a different effect if the translated spectra are added over a fixed interval. The largest divergence can come from its very end, even when the probe gives this end little weight.
+
+\begin{samepage}
+\begin{prop}\label{endwindow}
+Fix a center $X$ and a width $\ell>0$. Suppose $\theta(X+\ell z)$ has a unique minimum $\theta_e<0$ at $z_e=\pm1$, with $X_e=X+\ell z_e$ and $\theta'(X_e)\ne0$. If $K(z_e(1-y))\sim k y^\beta$ as $y\downarrow0$, with $k>0$ and $\beta>-1$, then
+$$\frac{\Lambda^{1+\beta}}{\sigma^{\theta_e}}Q_{\ell\sigma}(X,\sigma\xi)\longrightarrow \frac{k\Gamma(1+\beta)}{(\ell|\theta'(X_e)|)^{1+\beta}}\frac12\int_{-1}^1 C_{\operatorname{sgn}(\xi+y)}(X_e)|\xi+y|^{\theta_e}\,dy$$
+locally uniformly in $\xi$, where $C_\pm=\mathcal D\Gamma(-\theta)c_\pm/\pi$ at negative exponents.
+\end{prop}
+\end{samepage}
+
+\begin{proof}
+Near the end the exponent stays strictly negative. Dividing the bin by $\sigma^{\theta(Y)}$ gives the integral in the formula with $X_e$ replaced by $Y$, up to a uniform $o(1)$ by Lemma \ref{uniformpeak}. This integral is continuous jointly in position and bin center by local integrability uniformly on compact exponent intervals. Outside this neighborhood the minimum exceeds $\theta_e$ by some $h>0$. The expansion with canceled poles bounds the bins there by $O((1+\Lambda)(1+\sigma^{\theta_e+h}))$, negligible after normalization.
+
+At $z=z_e(1-y)$ we have $\theta(Y)-\theta_e=\ell|\theta'(X_e)|y+O(y^2)$. Put $t=\Lambda y$. After normalization the weight is bounded by a constant times $t^\beta e^{-ct}$ for some $c>0$ on a sufficiently short interval. Dominated convergence gives the displayed gamma factor.
+\end{proof}
+
+For a rectangular probe the loss is a factor of order $1/\Lambda$. A weight vanishing linearly at the same end produces a loss of order $1/\Lambda^2$.
+
+Suppose now that the window contains the drop at which the local exponent is least. The nondegeneracy in Theorem \ref{unimodal} gives a different power of the logarithm. Write $x(Y)$ for the local drop in units of $S$.
+
+\begin{samepage}
+\begin{cor}\label{innerwindow}
+Suppose $x(Y)=x_{\min}(j)$ at just one point $Y_m=X+\ell z_m$ of the window, with $-1<z_m<1$. Assume $K$ is continuous and positive there and
+$$x(Y)-x_{\min}(j)\sim \beta_m(Y-Y_m)^k,\qquad \beta_m\ne0$$
+for some integer $k\ge1$. With $\zeta=\zeta(j)$ and $\lambda_m=\ell^{2k}\beta_m^2\theta_{xx}(x_{\min}(j),j)/2$ we have
+$$\begin{aligned}
+ \Lambda^{1/(2k)}\sigma^\zeta Q_{\ell\sigma}(X,\sigma\xi)
+ &\longrightarrow\frac{2\Gamma(1+1/(2k))K(z_m)}{\lambda_m^{1/(2k)}}\,\mathcal C(\xi)\\
+ \mathcal C(\xi)&=\frac12\int_{-1}^1 C_{\operatorname{sgn}(\xi+y)}(Y_m)|\xi+y|^{-\zeta}\,dy
+\end{aligned}$$
+locally uniformly in $\xi$ as $\sigma\downarrow0$, with $X,\ell$ fixed.
+\end{cor}
+\end{samepage}
+
+\begin{proof}
+Theorem \ref{unimodal} gives $\lambda_m>0$ and
+$$\theta(Y)+\zeta\sim \lambda_m(z-z_m)^{2k}$$
+with a strictly positive gap outside any neighborhood of $z_m$. As in Proposition \ref{endwindow}, it suffices to integrate the normalized bins near this point, with the factor $\exp[-\Lambda(\theta(Y)+\zeta)]$. Use $t=(\lambda_m\Lambda)^{1/(2k)}(z-z_m)$. The factor converges to $e^{-t^{2k}}$ and is bounded by $e^{-t^{2k}/2}$ in a fixed small neighborhood in $z$. Its limiting integral over the line is $2\Gamma(1+1/(2k))$, giving the result.
+\end{proof}
+
+In particular a transverse passage gives a loss of order $1/\sqrt \Lambda$. Even if the order of contact is unknown, it can be separated from the current. Indeed the height $H_\sigma=Q_{\ell\sigma}(X,0)$ satisfies
+$$\lim_{\sigma\downarrow0}\frac{\log H_\sigma}\Lambda=\zeta(j),\qquad
+\lim_{\sigma\downarrow0}\frac{\zeta(j)\Lambda-\log H_\sigma}{\log \Lambda}=\frac1{2k}$$
+since $\mathcal C(0)>0$. The first limit determines $j$ by Theorem \ref{best}. The second uses the same readings at finer resolution.
+
+\section{Frequency resolution}
+
+Can we detect the sign of a small exponent from a single trace? The leading height in Theorem \ref{spatialcross} can grow logarithmically on either side of the critical position. Instead of using this height we compare readings on both sides of the observed maximum. We allow the spatial width and the bin width to decrease at different rates.
+
+Fix a center $X$ and use the common frequency average $P_{\ell\sigma}$. Let $\tau$ bound
+$$\sigma+\sup_{|Y-X|\le\ell}\left(|B_{\rm I}(Y)-B_{\rm I}(X)|+|a(Y)-a(X)|+|b(Y)-b(X)|\right)$$
+in our fixed units. For instance, a constant times $\sigma+\ell$ suffices on a compact smooth interval. We take $\tau\downarrow0$, keeping the gas in a compact part of the particle branch with common spectral windows as above.
+
+\Needspace*{5\baselineskip}
+\begin{samepage}
+\begin{lem}\label{locatepeak}
+Choose a sufficiently short fixed closed energy interval containing $-B_{\rm I}(X)$ in its interior. Every maximizing energy $\widehat\varepsilon$ of the binned trace on this interval satisfies
+$$|\widehat\varepsilon+B_{\rm I}(X)|\le C\tau$$
+uniformly in the choice of the spatial weight $K$.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+The bin average is continuous by local integrability and the uniform estimates of Lemma \ref{uniformpeak}. We first compare the unbinned densities at 2 offsets $v_0,v_1$ from the same local turn. The coefficients $c_\pm$ stay bounded away from zero and $|\log\rho|\le C_0|\theta|$ by the formula for $\rho$. Thus if $|v_1|\ge R|v_0|>0$ with $R=\exp(C_0+1)$, then
+$$\log\frac{c_{\operatorname{sgn}v_1}|v_1|^\theta}{c_{\operatorname{sgn}v_0}|v_0|^\theta}=\theta\log|v_1/v_0|+O(C_0|\theta|)$$
+where the absolute error is at most $C_0|\theta|$. For $\theta\ne0$ this logarithm has the sign of $\theta$ and modulus at least $|\theta|$. Hence the larger of the 2 positive terms exceeds the smaller by at least $1-e^{-|\theta|}$ times the larger. Since $-\theta\Gamma(-\theta)=\Gamma(1-\theta)$, the difference of the leading densities at $v_0,v_1$ is at least
+$$c_1\max(|v_0|^\theta,|v_1|^\theta)$$
+for some $c_1>0$, also at $\theta=0$ by continuity. The common term disappears. Taking both offsets small absorbs the errors of Lemma \ref{uniformpeak}.
+
+At the true central energy the translations from motion of the turn and from binning give $|v_0|\le\tau$. For a trial energy farther than $(R+1)\tau$ the same translations give $|v_1|\ge R\tau$. The strict comparison holds almost everywhere in the bin and survives both averages. This proves the bound for every maximum.
+\end{proof}
+
+We measure from any such maximum and put $T(s)=P_{\ell\sigma}(X,\widehat\varepsilon+B_{\rm I}(X)+s)$. Define the even and odd combinations
+$$\begin{aligned}
+ \mathcal E(w)&=T(w)+T(-w)-T(2w)-T(-2w)\\
+ \mathcal O(w)&=2[T(w)-T(-w)]-[T(2w)-T(-2w)]
+\end{aligned}$$
+for $w>0$. Both remove an arbitrary affine function of energy. To form $2$ ratios we use just the readings at $\pm w,\pm2w,\pm4w$.
+
+\begin{samepage}
+\begin{thm}\label{sixreadings}
+Let $w\to0$ and $\tau/w\to0$. With $q=2^{\theta(X)}$ and $e=\tau/w+w^{1-\eta}$ for fixed $0<\eta<1/2$, we have
+$$\frac{\mathcal E(2w)}{\mathcal E(w)}=q+O(e),\qquad \frac{\mathcal O(w)}{\mathcal E(w)}=\frac{\rho-1}{\rho+1}\frac{2-q}{1-q}+O(e)$$
+at $X$. The second main term at $\theta=0$ is $\pi\cot(\pi a)/(2\log 2)$. The $2$ ratios determine $\gamma,M$ up to $O(e)$ locally uniformly on the particle branch.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+We first improve the error for these particular differences. Write either combination as $\sum_j d_j T(wy_j)$ with $\sum_j d_j=\sum_j d_j y_j=0$. Before the averages the local offsets are $wy_j+v_0$ with a common $v_0=O(\tau)$ by Lemma \ref{locatepeak}. The multiplier in Fourier inversion satisfies
+$$\left|\sum_j d_j e^{it(wy_j+v_0)}\right|\le C\min((tw)^2,1)$$
+by the 2 cancellations. The low time contribution is $O(w^2)$ and the remainder at $Y$ costs at most a constant times
+$$\int_1^\infty \min((tw)^2,1)t^{-2-\theta(Y)+\eta}\,dt=O(w^{1+\theta(Y)-\eta})$$
+uniformly, by scaling. We can extend the leading Fourier integral down to zero at cost $O(w^2)$ by the same cancellations. This gives the powers of Lemma~\ref{uniformpeak} with coefficients $\mathcal D\Gamma(-\theta)c_\pm/\pi$, summed with the weights $d_j$. Indeed the damped gamma integral applies first for $\theta<0$. The combination at small $t$ is integrable through $\theta=0$ and the tail converges locally uniformly by integration by parts since each offset is nonzero. This gives the continuation, including the logarithm and the step.
+
+At these offsets we can omit $v_0$ at cost $O(w^{\theta(Y)}\tau/w)$ by the mean value theorem, since $|y_j|\ge1$ and $\theta\Gamma(-\theta)$ stays bounded. Write $q_Y=2^{\theta(Y)}$ and evaluate the coefficients at $Y$. The 2 resulting expressions are
+$$\frac{\mathcal D(Y)}\pi w^{\theta(Y)}\Gamma(-\theta(Y))\begin{cases}
+ (c_++c_-)(1-q_Y)&\text{for }\mathcal E(w)\\
+ (c_+-c_-)(2-q_Y)&\text{for }\mathcal O(w)
+\end{cases}$$
+with an extra factor $q_Y$ in the first line for $\mathcal E(2w)$. The products of the gamma factor with the respective lines are smooth through zero exponent. The first is strictly positive, with value $2\cos(\pi b)\log 2$ there.
+
+Replace these smooth products and $q_Y$ by their central values at cost $O(\tau)$ after removing the common factor $\mathcal D(Y)w^{\theta(Y)}/\pi$. This positive factor has the same average in all 3 expressions and its average is comparable to $w^{\theta(X)}$, since $\tau|\log w|\to0$. It cancels in the ratios. This proves both estimates, including the limiting formula by expansion of $\rho$.
+
+For the inversion let $R$ be the second main term. From $q$ we get $\theta=\log(q)/\log 2$. With $z=R(1-q)/(2-q)$ we have
+$$\rho=\frac{1+z}{1-z},\qquad \cot(\pi a)=\frac{\cos(\pi\theta)-\rho}{\sin(\pi\theta)},\qquad b=\frac12+\theta-a$$
+where the middle quotient extends smoothly with value $2R\log 2/\pi$ at zero. Take $0<a<1$. The inverse from $a,b$ to $\gamma,M$ is analytic by \cite[Theorem 6.3]{IV}. The mean value theorem now gives the claimed error.
+\end{proof}
+
+Near a transverse crossing, $q'(X_*)=\theta'(X_*)\log 2\ne0$. Thus the first ratio detects the sign of $\theta(X)$ whenever $|X-X_*|$ exceeds a sufficiently large constant times $e$. For $w=\sqrt\tau$ this gives a distance of order $\tau^{(1-\eta)/2}$. Balancing the errors gives
+$$w=\tau^{1/(2-\eta)},\qquad e=2\tau^{(1-\eta)/(2-\eta)}$$
+which resolves positions much closer to the transition than the scale $1/\log(1/\tau)$.
+
+These bounds concern exact averages. Once the origin is known to $O(\tau)$, additive errors bounded by $h_0$ in the $6$ readings contribute $O(h_0/w^{\theta(X)})$ to the ratios if this quantity is small, since $\mathcal E(w)$ is comparable to $w^{\theta(X)}$. For example, at a distance asymptotic to a positive constant times $1/\log(1/\tau)$, either choice of $w$ gives $w^{\theta(X)}$ bounded above and below by positive constants. Errors $o(1/\log(1/\tau))$ then suffice. Locating the peak from noisy data is a separate question.
+
+\section{A probe of fixed width}
+
+Can we leave the width of the instrument alone? Take a rectangular spatial window, with a sharp cut on either side. As the drop varies along this interval the turn runs through an interval of energies. At an interior energy there are contributions from both sides of the local singularity. At an end one of these contributions stops. This is where we shall place the frequency bins.
+
+Write $B_{\rm I}(Y)$ for the local depth, in units $S=1$. Suppose $B_{\rm I}'$ is nowhere zero on a compact interval in the supersonic part of the guide. Take $[X,X+\ell]$ in this interval and put
+$$R_X(v)=\frac1\ell\int_X^{X+\ell}I_Y(v+B_{\rm I}(Y)-B_{\rm I}(X))\,dY$$
+so the origin is the energy of the turn at the left end. We keep $\ell>0$ fixed. Assume that the interval lies in a patch with common windows as in Lemma \ref{uniformpeak}. Near a transverse logarithmic transition we can, and do, take $|\theta(Y)|\le1/8$ throughout it.
+
+For a constant local profile $I$ and $B_{\rm I}'=\beta$ constant, differentiation of the integral gives
+$$R_X'(v)=\frac{I(v+\beta\ell)-I(v)}{\ell\beta}$$
+in distributions. The first term is smooth at zero for a smooth profile off its singularity. With a varying local gas we need a replacement for this elementary formula. In particular we have estimates in time for the remainder of the local spectrum, with no derivatives in the gas parameters.
+
+\begin{samepage}
+\begin{lem}\label{endderivative}
+Under these assumptions the averaged line is locally absolutely continuous near zero. Its derivative has the form
+$$R_X'(v)=-\frac{I_X(v)}{\ell B_{\rm I}'(X)}+H_X(v)$$
+where $H_X$ is locally H\"older continuous of order $1/2$. The bounds are uniform for fixed $\ell$ on the indicated patch, with $|B_{\rm I}'|$ bounded away from zero.
+\end{lem}
+\end{samepage}
+
+\begin{proof}
+Separate the time transform in Lemma \ref{uniformpeak} into the leading term, with a smooth cutoff to $|t|\ge1$ equal to $1$ above $2$ in modulus, and the rest. Write $I_Y=\mathcal I_Y+E_Y$ for the inverse transforms. The part supported in bounded time has bounded energy derivatives of every fixed order. The high time remainder and its derivatives of orders $i$ are $O_i(|t|^{-7/4-i})$ by taking $\eta=1/8$. Thus $E_Y$ is uniformly H\"older continuous of order $1/2$ by Fourier inversion. We claim in addition that
+$$|E_Y'(v)|\le C|v|^{-1/4},\qquad |E_Y''(v)|\le C|v|^{-5/4}$$
+for $0<|v|\le1$, with bounded derivatives away from zero on compact sets.
+
+Indeed, use a smooth partition into intervals $|t|\asymp T$ with $T$ dyadic. After $i=1,2$ derivatives in $v$, the contribution is bounded by
+$$C_N T^{i-3/4}(1+T|v|)^{-N}$$
+by $N$ integrations by parts in $t$. Sum first up to $1/|v|$ and then above it. This proves the claim. The first derivative is locally integrable and $E_Y$ continuous through zero, so it is also the distributional derivative there.
+
+Put $w=v+B_{\rm I}(Y)-B_{\rm I}(X)$. In the average of $E_Y'(w)$ we can estimate lengths by $dw$ up to a constant by monotonicity. For an increment $h$ the part $|w|\le2|h|$ costs $O(|h|^{3/4})$ by the first estimate, including the translated term. Off this part the second estimate costs at most
+$$C|h|\left(1+\int_{2|h|}^1 t^{-5/4}\,dt\right)=O(|h|^{3/4})$$
+for small increments. This proves the required regularity for the averaged remainder.
+
+For $\mathcal I_Y$ we can differentiate the time amplitude at fixed offset in $Y$. Denote this operation by $\partial_1$. The Fourier integrals for $\mathcal I_Y,\partial_1\mathcal I_Y$ have the bounds
+$$|\mathcal I_Y(v)|+|\partial_1\mathcal I_Y(v)|\le C|v|^{-1/4},\qquad
+|\mathcal I_Y'(v)|+|\partial_1\mathcal I_Y'(v)|\le C|v|^{-5/4}$$
+near zero. In fact the derivative of the variable exponent costs at most $1+\log T$ on each dyadic interval, absorbed in $T^{1/8}$ in the same argument. The bounds apply also with a smooth upper cutoff in time, uniformly in its scale.
+
+For the leading term, integration by parts in $Y$ yields
+$$\begin{aligned}
+ \int_X^{X+\ell} \mathcal I_Y'(w)\,dY
+ &=\left[\frac{\mathcal I_Y(w)}{B_{\rm I}'(Y)}\right]_X^{X+\ell}\\
+ &\quad+\int_X^{X+\ell}\left[\frac{B_{\rm I}''(Y)\mathcal I_Y(w)}{B_{\rm I}'(Y)^2}
+ -\frac{\partial_1\mathcal I_Y(w)}{B_{\rm I}'(Y)}\right]dY
+\end{aligned}$$
+as an identity of distributions in $v$. One can first insert the upper cutoff and remove it by local integrability on the right. The integral on the right has increments $O(|h|^{3/4})$ by the preceding splitting argument. The contribution at the far end is smooth near zero since the depth difference has modulus at least $\ell\min|B_{\rm I}'|$. At the near end we may restore $E_X(v)$ at the cost of a H\"older continuous function of order $1/2$. This gives the formula with a locally integrable right hand side. The original integral is continuous by the same small interval argument with $|w|^{-1/4}$, which identifies its absolutely continuous representative.
+\end{proof}
+
+The sharp edge of the aperture is important here. In the interior of a region of strictly monotone depth a smooth weight of compact support gives no boundary term at all. The argument shows that the resulting line has a locally H\"older continuous first derivative of order $1/2$ there.
+
+For $r>0$ let
+$$P_r^\pm=\frac1r\int_0^r R_X(\pm v)\,dv,\qquad L_r=\frac{P_r^+-P_r^-}{r},\qquad U_r=L_{2r}-L_r$$
+be the means, slope and change of slope. The unknown slope of a smooth background cancels. In order to retain the asymmetry form also
+$$V_r=\frac{P_{2r}^++P_{2r}^- -P_r^+-P_r^-}{r}$$
+using the same bins. The origin of these readings is the energy at the selected end. It need not be a maximum of the averaged line.
+
+\begin{samepage}
+\begin{thm}\label{edgeprobe}
+With the hypotheses of Lemma \ref{endderivative}, write $\theta=\theta(X)$ and $\rho=c_+(X)/c_-(X)$. Then
+$$\frac{U_{2r}}{U_r}=2^\theta+O(r^{1/4}),\qquad
+\frac{V_r}{U_r}=\frac{\rho-1}{\rho+1}\frac{2^{1+\theta}-1}{2^\theta-1}+O(r^{1/4})$$
+as $r\downarrow0$. At zero exponent the second main term is $-\pi\tan(\pi b)/(2\log 2)$. The limiting pair determines the local coupling $\gamma$ and Mach number $M$.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Set $d_0=1/(\ell B_{\rm I}'(X))$. For $\theta\ne0$ the primitive of the singular term on either side is
+$$-d_0 C_\pm\,\operatorname{sgn}(v)\frac{|v|^{1+\theta}}{1+\theta},\qquad
+ C_\pm=\frac{\mathcal D(X)}{\pi}\Gamma(-\theta)c_\pm(X)$$
+up to a common affine function in the profile. The error in the primitive after removing this affine part is $O(|v|^{1+\theta+1/4})$ by the lemma and the expansion in Lemma \ref{uniformpeak}. This estimate is uniform even though the slope of the affine part may grow when $\theta$ tends to zero.
+
+Both combinations kill the affine function. A second integration gives
+$$\begin{aligned}
+ U_r&=-d_0(C_++C_-)\frac{2^\theta-1}{(1+\theta)(2+\theta)}r^\theta+O(r^{\theta+1/4})\\
+ V_r&=-d_0(C_+-C_-)\frac{2^{1+\theta}-1}{(1+\theta)(2+\theta)}r^\theta+O(r^{\theta+1/4})
+\end{aligned}$$
+with continuous coefficients through $\theta=0$. Indeed in the first line the zero of the power difference cancels the pole. In the second it is the difference of the cosines that vanishes. Equivalently, integration of the logarithm and the step gives $d_0 A(X)\log 2$ and $-d_0 A(X)\pi\tan(\pi b)/2$ for the 2 leading terms there, with $A$ as in Section 7.
+
+The coefficient of $r^\theta$ in $U_r$ is bounded away from zero in modulus. Division gives both estimates. At nonzero exponent recover $\rho$ from the second limit, and use $\rho=\cos(\pi\theta)-\sin(\pi\theta)\cot(\pi a)$. At zero exponent the second limit gives $b$ directly. These inverses join smoothly by cancellation of the simple zero, and $a,b$ determine $\gamma,M$ by \cite{IV}.
+\end{proof}
+
+At a transverse crossing the derivative of $2^\theta$ in position is nonzero. Hence a scan in $X$ with the bins placed at the respective end energies locates the transition to within $O(r^{1/4})$ by the first ratio, in the following precise sense. On a sufficiently short fixed interval about the crossing every point where the ratio differs from $1$ by at most $C r^{1/4}$ is that close, by the mean value theorem. For $C$ large enough the set contains the crossing.
+
+In this procedure an additive error bounded by $\delta$ in each bin mean contributes at most $O(\delta/r)$ to either difference. Its effect on the ratios is $O(\delta/r^{1+\theta})$ when this is small. Thus the price of keeping a fixed spatial width is an extra power of the energy scale in the precision required of the measurements.
+
+\section{The phase of the spectrum}
+
+Suppose we know the potential drop and can locate the particle turn at one point of the guide. The ratio $F=\mathcal B/x$ alone leaves a family of gases. What else can we read at the same point? The phase of the Fourier transform is useful because a symmetric spatial average can change the size of an oscillation considerably while preserving its phase up to a sign.
+
+We begin with the inverse problem in the gas, independently of the averaging. The phase determines the product
+$$G=zY=\frac12+\frac{2\phi}{\pi}$$
+which decreases strictly from $1$ to $0$ as $x$ increases at fixed $j$. For a known dimensionless current it already determines the drop. When the current is unknown, it is convenient to keep this product fixed and let the density vary.
+
+At each fixed phase we have $j'(Q)>0$ by Lemma \ref{declevels}. Along this level the slope $z$ also increases with $Q$, since $w'<0$ and $Z(Q+w;Q)$ increases at fixed $w$ and decreases at fixed $Q$ as $w$ increases. We use $A,B,H$ again for the charges and the edge profile.
+
+The $2$ increases have the same effect on the ratio $F$. Here the sign at fixed $z$ is essential. The drop itself need not be held fixed in this experiment.
+
+\begin{samepage}
+\begin{thm}\label{phaseinverse}
+The map
+$$(x,j)\longmapsto\left(\frac{\mathcal B(x,j)}{x},\phi(x,j)\right)$$
+is a real analytic diffeomorphism of the positive quadrant onto $(1,\infty)\times(-\pi/4,\pi/4)$.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+The particle sheet $0<Q<s$ is parameterized by $x,j>0$. Indeed at fixed $j$ the drop has derivative $c-u^2/c<0$ in $Q$ and runs from infinity to zero on $0<Q<q$. We can also use $z,j$ locally since $z_x|_j<0$. Strict concavity gives $F_x|_j=(z-F)/x<0$, hence $F_z|_j>0$. Together with $F_j|_z>0$ from the proof of Proposition \ref{criticslope} this gives
+$$\left.\frac{dF}{dQ}\right|_G=\left.\frac{\partial F}{\partial z}\right|_j\left.\frac{dz}{dQ}\right|_G+\left.\frac{\partial F}{\partial j}\right|_z\left.\frac{dj}{dQ}\right|_G>0$$
+at every point. Thus the Jacobian in $Q,G$ is nonzero everywhere.
+
+For $Q\downarrow0$ the product tends to $1-2\arctan(s)/\pi$ locally uniformly on $s>0$. Bracketing the prescribed value $g_0=1/2+2\phi/\pi$ gives $s\to\cot(\pi g_0/2)$ and $j\to0$. The bound $1<F<d(q)$ gives $F\to1$.
+
+For $Q\to\infty$ the product at $s=Q+w$ tends to $H(w)^2$ at every fixed $w>0$. Thus $w$ tends to the unique positive solution of $H(w)^2=g_0$. In particular $A\to\sqrt{g_0}$ and $z=dA\to\infty$. Since $F>z$, this proves the other endpoint limit. The strict derivative and the real analytic inverse function theorem finish the proof.
+\end{proof}
+
+For a physical measurement use $F=B_{\rm I}/D$. At the measured phase one can solve for $Q$ by a scalar search, computing $s$ at each trial value from the charge product. With $x,j$ recovered and the mass known, we obtain
+$$S=\frac{D}{x},\qquad g=\hbar\sqrt{\frac{S}{m}},\qquad J=\frac{Sj}{\hbar}$$
+from one positive drop. For fixed $m,D>0$ the change $(g,J)\longmapsto(x,j)$ is itself an analytic diffeomorphism of the positive quadrant. The absolute energy of the turn matters in this reconstruction.
+
+There is a useful extension in which the measurements are made at different places. Fix either a phase $\phi_0$ strictly between the endpoints or a local exponent $\theta_0$ with $0\le\theta_0<1/2$. Let $\xi(j)$ be the dimensionless drop at this level. The measurement of the physical drop $D_{\rm level}=S\xi(j)$ at this level, together with $B_{\rm I}(D_0)$ at any prescribed $D_0>0$, gives an analytic diffeomorphism onto the same data region as in Theorem \ref{onefrequency}. Indeed $j\xi'/\xi<2/3$ by Proposition \ref{positivelevels}, Lemma \ref{declevels} and Theorem \ref{dropgrowth}. The derivative of $F(\lambda\xi(j),j)$ is therefore positive by the argument of Theorem \ref{onefrequency}, for every $\lambda>0$. For an exponent level the same proof at $\lambda=1$ works since $z=dA>d/\sqrt2$ by $A^2+B^2\ge1$ and $A>B$, and $z$ increases with $Q$ by $w'<0$ as for a fixed phase. The same comparison with $\min(1,1/\lambda)$ gives the general case. This applies in particular to the symmetric cusp.
+
+We next show how to read the $2$ data from an average in laboratory energy. Return to the fixed units $S=1$. At a position $X$ on a smooth supersonic branch write $B_{\rm I}(X)$ for the local depth. Use the same small momentum and energy windows as in Lemma \ref{uniformpeak}. For an absolute energy measurement choose a common smooth laboratory cutoff, supported in a small interval and equal to one around all the nearby turns, before binning. In the centered variable these cutoffs are translates with bounded derivatives, equal to one on a common neighborhood of zero. Lemma \ref{uniformpeak} applies uniformly, since the windows in the proof of \cite[Theorem 11.1]{IV} can be chosen in these bounded families. A change to calibrated energy units just rescales the inverse energy $t$ and the positive amplitude.
+
+Take an even spatial weight $K\geq0$ of integral $1$ on $[-1,1]$ and a frequency bin of half width $\sigma$ in energy units. Put
+$$\widehat K(p)=\int_{-1}^1 e^{ipy}K(y)\,dy,\qquad h(p)=\frac{\sin p}{p},\qquad h(0)=1$$
+so that both functions are real. No smoothness of $K$ is needed.
+
+Let $\mathcal J$ denote the Fourier transform of the averaged line in laboratory energy with kernel $e^{-it\varepsilon}$. By translation and binning we have
+$$\begin{aligned}
+ \mathcal J(t)&=\int e^{-it\varepsilon}P_{\ell\sigma}(X,\varepsilon+B_{\rm I}(X))\,d\varepsilon\\
+ &=h(t\sigma)\int_{-1}^1 K(y)e^{itB_{\rm I}(X+\ell y)}J_{X+\ell y}(t)\,dy
+\end{aligned}$$
+where $J_{X+\ell y}$ is centered at the individual turn. The first integral uses the laboratory spectrum directly. In particular we need no preliminary estimate of $B_{\rm I}(X)$ to form it.
+
+We take $t$ large with $t\ell$ and $t\sigma$ bounded. The derivative $\mathcal J'(t)$ is always taken with $\ell,\sigma$ fixed, using the same line and inserting $-i\varepsilon$ under the first integral. This distinction matters even when the widths are chosen as functions of the observation time.
+
+\Needspace*{10\baselineskip}
+\begin{samepage}
+\begin{thm}\label{twomodes}
+Put $p=t\ell B_{\rm I}'(X)$ and $r=t\sigma$. Suppose that $t\ell,t\sigma$ remain bounded and
+$$|h(kr)\widehat K(kp)|\geq c_0>0\qquad(k=1,2)$$
+as $t\to\infty$. Then, with the principal argument and any $\eta>0$, we have
+$$\begin{aligned}
+ \frac12\arg\left[\left(\frac{\mathcal J(t)^2}{\mathcal J(2t)}\right)^2\right]&=\phi(X)+O_\eta(t^{-1+\eta})\\
+ Im\,\frac{\mathcal J'(t)}{\mathcal J(t)}&=B_{\rm I}(X)+O_\eta(t^{-2+\eta})
+\end{aligned}$$
+uniformly on compact intervals where the local spectral estimates hold and the indicated bounds are common.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Write $\lambda=1+\theta(X)$, $B_0=B_{\rm I}(X)$ and $Y=X+\ell y$. For $k=1,2$ Taylor expansion gives
+$$kt(B_{\rm I}(Y)-B_0)=kpy+O(t^{-1}),\qquad (kt)^{\theta(X)-\theta(Y)}=1+O(t^{-1}\log t)$$
+uniformly for $|y|\leq1$. The smooth amplitude and phase change by $O(t^{-1})$. Thus Lemma \ref{uniformpeak} gives
+$$\mathcal J(kt)=\mathcal D(X)e^{iktB_0+i\phi(X)}(kt)^{-\lambda}\left[h(kr)\widehat K(kp)+O_\eta(t^{-1+\eta})\right]$$
+for both modes. The ratio in the first assertion cancels the phase linear in $t$. Squaring removes the possible sign of the real factor. Since $-\pi/4<\phi<\pi/4$, $2\phi$ stays away from the cut of the principal argument.
+
+For the depth, first remove $h(t\sigma)$ and call the resulting integral $V(t)$. The logarithmic derivative of this real factor is real. At $Y$ the differentiated time estimate gives
+$$J'_Y(t)+\frac{\lambda}{t}J_Y(t)=O_\eta(t^{-\lambda-2+\eta})$$
+because $|\theta(Y)-\theta(X)|=O(t^{-1})$. Thus $V'(t)-(iB_0-\lambda/t)V(t)$ equals
+$$\int_{-1}^1 i(B_{\rm I}(Y)-B_0)K(y)e^{itB_{\rm I}(Y)}J_Y(t)\,dy+O_\eta(t^{-\lambda-2+\eta})$$
+by differentiation at fixed width. The extra factor in the integral is $i\ell y B_{\rm I}'(X)+O(t^{-2})$. We may therefore apply the first expansion inside the integral with an extra gain of $1/t$. Dividing by $V(t)$ gives
+$$\frac{V'(t)}{V(t)}=iB_0-\frac{\lambda}{t}+\ell B_{\rm I}'(X)\frac{\widehat K'(p)}{\widehat K(p)}+O_\eta(t^{-2+\eta})$$
+since the derivative of the kernel transform inserts $iy$. Evenness makes the term of order $\ell$ real, proving the second estimate.
+\end{proof}
+
+For instance, if $|p|\leq p_0<\pi/4$, then $\widehat K(kp)\geq\cos(2p_0)>0$ for both modes and every even weight under consideration. Taking $0\leq r\leq r_0<\pi/2$ bounds the bin factors away from zero as well. This gives a range in which the spatial weight need never be calibrated. A rectangular aperture has $\widehat K(p)=h(p)$, so an observation at $p=\pi/2$ loses the leading term at the second mode.
+
+Multiplying the entire reading by a positive constant changes neither estimate. Moving the energy origin leaves the phase estimate unchanged but shifts the recovered depth. With a calibrated origin and a known drop bounded away from zero, Theorem \ref{phaseinverse} gives errors $O_\eta(t^{-1+\eta})$ in the recovered gas parameters on compact subsets of the data region. This conclusion follows by bounding the inverse derivative there. Close to a zero of a transfer factor the division in the reconstruction can amplify the observational error even at a fixed gas.
+
+There is a way to dispense with the preliminary location of the end energy in Section 9. It also removes the restriction to exponents close to zero. Use a fixed spatial interval $[X_0,X_1]$ with $B_{\rm I}'$ nowhere zero, common windows as above and a smooth weight $W\ge0$ on this closed interval with $W(X_0)>0$. Write $B_i=B_{\rm I}(X_i)$ for $i=0,1$. Take a closed bounded search interval containing $B_0$ in its interior and missing $B_1$. If $W(X_1)=0$ the last restriction is unnecessary.
+
+Use the transform of this spatial average, with the bin factor removed,
+$$V(t)=\int_{X_0}^{X_1}W(Y)e^{itB_{\rm I}(Y)}J_Y(t)\,dY$$
+so $V$ can be obtained from the binned line on any band where $h(t\sigma)$ is bounded away from zero. Fix a smooth function $\psi\ge0$ on the line supported in $[1,2]$, positive on an interval. For large $T$ form
+$$\mathcal A_T(b)=\int_1^2\psi(v)e^{-iTvb}V(Tv)\,dv$$
+and take any maximizer $b_T$ of its modulus on the search interval. Here $b$ is a trial depth. For the bands with parameters $T,2T$ one may take $4T\sigma\le\pi/2$.
+
+\begin{samepage}
+\begin{thm}\label{band}
+Put $\theta_0=\theta(X_0)$, $\phi_0=\phi(X_0)$ and $\omega=\operatorname{sgn} B_{\rm I}'(X_0)$. At fixed spatial width and for every $\eta>0$ we have
+$$\begin{aligned}
+ b_T&=B_0+O_\eta(T^{-2+\eta})\\
+ -2-\log_2\frac{|\mathcal A_{2T}(b_{2T})|}{|\mathcal A_T(b_T)|}&=\theta_0+O_\eta(T^{-1+\eta})\\
+ \arg\left[-i\omega\mathcal A_T(b_T)\right]&=\phi_0+O_\eta(T^{-1+\eta})
+\end{aligned}$$
+for the principal argument. This holds throughout the supersonic branch.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Put $\xi=T(B_0-b)$ and $\theta_m=\min_{[X_0,X_1]}\theta$. We claim that
+$$T^{2+\theta_0}\mathcal A_T(B_0-\xi/T)
+=i\omega C_0e^{i\phi_0}H(\xi)+o(1),\qquad C_0=\frac{W(X_0)\mathcal D(X_0)}{|B_{\rm I}'(X_0)|}$$
+uniformly on the search interval in $b$, where
+$$H(\xi)=\int_1^2 e^{iv\xi}\psi(v)v^{-2-\theta_0}\,dv$$
+is the Fourier integral of a positive weight. On compact $\xi$ intervals we claim the stronger error $O_\eta(T^{-1+\eta})$ with one derivative in $\xi$.
+
+For the leading term of Lemma \ref{uniformpeak} integrate by parts in $Y$ with the derivative of the phase $itB_{\rm I}'(Y)$. The lower end gives $i\omega C_0 e^{i\phi_0+itB_0}t^{-2-\theta_0}$, yielding the term displayed. The first boundary term at the other end vanishes when $W(X_1)=0$. Otherwise it decays faster than any power after integration in $v$, since the phase there is $Tv(B_1-b)$ with $|B_1-b|$ bounded below.
+
+Integrate by parts a total of $3$ times. The terms of orders $2,3$ at either end are bounded before the $v$ integration by $O(t^{-3-\theta(X_i)}(1+\log t)^2)$. The remaining integral is $O(t^{-4-\theta_m}(1+\log t)^3)$, since each spatial derivative costs at most one logarithm in the amplitude. As $\theta_0-\theta_m<1$, these suffice for the uniform error. For bounded $\xi$ the other end is separated in energy even if $W(X_1)=0$, giving the stronger estimate. A derivative in $\xi$ inserts only $iv$.
+
+For the remainder of Lemma \ref{uniformpeak} reverse the order of integration. At each $Y$ integrate in $v$ first. The time derivative estimates allow arbitrarily many integrations by parts, giving a bound
+$$C_{N,\eta}T^{-2-\theta(Y)+\eta}(1+T|B_{\rm I}(Y)-b|)^{-N}$$
+also with one derivative in $\xi$. Integration in $Y$ costs $O(T^{-1})$ after replacing $\theta(Y)$ by $\theta_m$, since $|B_{\rm I}'|$ is bounded below. Take $\eta<1+\theta_m-\theta_0$ for the uniform claim. For bounded $\xi$ use instead a fixed neighborhood of $X_0$ with $|\theta(Y)-\theta_0|<\eta/2$, using $\eta/2$ in the bound. Off this neighborhood we gain arbitrary powers by taking $N$ large. This proves both estimates.
+
+The strict triangle inequality away from zero and decay at infinity show that $|H|$ has its unique maximum at zero and all maximizing $\xi$ tend to zero. The second derivative of $|H|^2$ there is $-2H(0)^2$ times the variance of $v$ for the normalized weight, hence strictly negative. At an interior maximum the first derivative of the squared modulus vanishes. The stronger estimate and the mean value theorem now give $\xi=O_\eta(T^{-1+\eta})$. Substituting in the leading term and using $H(0)>0$ proves the formulas.
+\end{proof}
+
+Thus a fixed aperture with a sharp end gives the energy, exponent and phase at that end. Its spatial weight need not be known. Even $\omega$ can be read from the sign of $Im\,\mathcal A_T(b_T)$ for large $T$, since $\cos\phi_0>0$. The estimates use the same calibration on both bands. In particular an unknown common positive gain cancels. An absolute error $\delta$ in $V$ contributes at most $\delta\int\psi$ to the band integral before scaling, so the loss of one power caused by the spatial average also matters in this procedure.
+
+\section{Stationary points in the guide}
+
+Suppose the potential has a stationary point away from the top of the barrier. A spatial interval about it then samples a narrower range of turning frequencies than an interval of the same length at an ordinary point. Can the averaged line actually diverge? We take a smooth weight, so there is no contribution from sharp ends.
+
+Let $X_0$ be a supersonic position, and use the units of the gas. Write
+$$B_{\rm I}(X)-B_{\rm I}(X_0)=\beta(X-X_0)^k+O(|X-X_0|^{k+1}),\qquad \beta\ne0$$
+with $k\ge2$ an integer and the profile smooth. By Proposition \ref{energyfacts} this is the order of the first nonconstant term in the drop. In particular any such order can be realized locally by prescribing a positive drop. For a smooth weight $W\ge0$ positive at $X_0$ with integral $1$ and sufficiently small compact support about $X_0$, put
+$$R(v)=\int W(X)I_X(v+B_{\rm I}(X)-B_{\rm I}(X_0))\,dX$$
+with a common choice of windows as in Section 7. We use $W$ here only as a spatial weight.
+
+For comparison, Golovach, Minguzzi and Glazman \cite[Section IV D]{GMG} obtain the coefficients for a quadratic trap and state the general change $\mu_1\to\mu_1-1/d$ at a density maximum of order $d$. In signed powers this adds $1/d$ to the local exponent at fixed momentum. Here the local exponent $\theta$ already includes the integration in momentum. The spatial shift is the same with $d=k$, the order of the drop along the current.
+
+The phase contributed by a stationary turn depends on the parity of $k$. Define
+$$C_k=2\Gamma(1+1/k)|\beta|^{-1/k}
+\begin{cases}
+ e^{i\operatorname{sgn}(\beta)\pi/(2k)}&k\ \text{even}\\
+ \cos(\pi/(2k))&k\ \text{odd}
+\end{cases}$$
+and set $\Theta=\theta(X_0)+1/k$, $\Phi=\phi(X_0)+\arg C_k$. We have $-1/2<\Theta<1$ and $|\Phi|<\pi/2$.
+
+\begin{samepage}
+\begin{thm}\label{flatspot}
+At positive times the Fourier transform of $R$ satisfies
+$$\widehat R(t)=A_0 e^{i\Phi}t^{-1-\Theta}+O(t^{-1-\Theta-\delta}),\qquad
+ A_0=|C_k| W(X_0)\mathcal D(X_0)$$
+for some $\delta>0$. If $\Theta<0$, the leading terms on the 2 sides of zero are
+$$\frac{A_0}{\pi}\Gamma(-\Theta)\cos(\Phi\mp\pi\Theta/2)|v|^\Theta$$
+with strictly positive coefficients. For $\Theta=0$ there is a logarithm of coefficient $A_0\cos\Phi/\pi$. For $\Theta>0$ the profile is continuous at zero.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Put $f(X)=B_{\rm I}(X)-B_{\rm I}(X_0)$. At fixed $t$ we integrate $W(X)e^{it f(X)}J_X(t)$. The contribution of the remainders in Lemma \ref{uniformpeak} is bounded by $O(t^{-2-\theta(X_0)+2\eta})$ if $|\theta(X)-\theta(X_0)|<\eta$ on the support. We are free to choose $\eta>0$ small compared with $1/k$.
+
+Change variable to $y=(X-X_0)(f(X)/(\beta(X-X_0)^k))^{1/k}$, using the positive real root. This is a smooth coordinate with derivative $1$ at $X_0$ and $f=\beta y^k$. After removing $t^{-1-\theta(X_0)}$, the leading integral becomes
+$$\int e^{it\beta y^k}a_t(y)\,dy,\qquad
+a_t(y)=W(X)\mathcal D(X)e^{i\phi(X)}t^{\theta(X_0)-\theta(X)}\frac{dX}{dy}$$
+where $\|a_t\|_{C^1}\le Ct^\eta(1+\log t)$. Subtract $a_t(0)$ times a fixed smooth cutoff equal to one near zero. The difference is bounded by $C|y|t^\eta(1+\log t)$ and has the corresponding first derivative bound.
+
+On $|y|\le t^{-1/k}$ the error in the integral is $O(t^{-2/k+\eta}(1+\log t))$. Outside, integrate once by parts using $itk\beta y^{k-1}$. The boundary term has the same bound, and the integral costs at most a constant times
+$$t^{-1+\eta}(1+\log t)\int_{t^{-1/k}}^{C} y^{1-k}\,dy
+=O(t^{-2/k+\eta}(1+\log t)^2)$$
+including $k=2$. For the cutoff term, scaling by $t^{1/k}$ gives $C_k t^{-1/k}$ up to $O(t^{-1})$. Indeed the integral on the positive half-line is $\Gamma(1+1/k)|t\beta|^{-1/k}e^{i\operatorname{sgn}(\beta)\pi/(2k)}$ by exponential damping after substitution of $|t\beta|y^k$. The other half-line gives either the same term or its conjugate. Removing the part outside the cutoff costs $O(t^{-1})$ by integration by parts. These estimates prove the time assertion.
+
+For inversion we explain why the remainder causes no difficulty even if $\Theta<0$. Separate the original remainders $r_X$. Their integral in time converges absolutely by Lemma \ref{uniformpeak}. For the leading spatial integral the argument just given applies to time derivatives as well. In detail, use the operator $t\partial_t$ on the integral. The term in which it falls on the exponential can be integrated by parts in $y$, since
+$$t\partial_t e^{it\beta y^k}=k^{-1}y\partial_y e^{it\beta y^k}$$
+and the amplitude has compact support. Thus this operator replaces $a_t$ by $t\partial_t a_t-\partial_y(ya_t)/k$, whose value at zero is $-a_t(0)/k$. Its first spatial derivative is $O(t^\eta(1+\log t)^2)$ by the explicit formula. Applying the same estimate, with a possible decrease of $\delta$, shows that the derivative of the error from this leading integral is $O(t^{-2-\Theta-\delta})$ after restoring the prefactor.
+
+For $\Theta<0$ split the inverse of this last error at $1/|v|$ and integrate by parts once on the tail. The result is $o(|v|^\Theta)$, including the possible logarithm at $\Theta+\delta=0$. For $\Theta=0$ the errors are integrable, and for $\Theta>0$ the entire transform is integrable. For the continuous case one can also check the value of the spatial integral at zero. Choose $\max(0,-\theta(X_0))<p<1/k$. On a sufficiently short interval the local expansion gives $|I_X(w)|\le C|w|^{-p}$ near zero. In the $y$ coordinate the set $|v+\beta y^k|<s$ has length at most $C s^{1/k}$ uniformly in $v$, by taking roots separately on both half-lines. Summing dyadically gives uniform integrability, so the spatial integral agrees with the continuous representative. The gamma integral of Lemma \ref{uniformpeak} now gives the claimed coefficients. For the negative powers both cosines are positive since
+$$|\Phi|+\pi|\Theta|/2<\pi/4+\pi/(2k)+\pi(1/2-1/k)/2=\pi/2$$
+by the strict bounds on the local exponent and phase.
+\end{proof}
+
+Thus a quadratic stationary point always gives a finite line, even in a region of power divergence for the local gas. For $k\ge3$ we need to know where the local exponent reaches $-1/k$. This is a different level problem from the logarithm at a single position. The local exponent at fixed current tends back to zero in the dilute limit, so an interval of divergence for the spatial average can have a second boundary.
+
+For clarity we vary the value $x$ of the drop at which the stationary point is placed. For each value we can take a different smooth guide with the same current. We are classifying possible local states, without requiring the same potential to have stationary points at all these drops.
+
+\begin{samepage}
+\begin{thm}\label{tworoots}
+For each integer $k\ge3$ let $j_k=\zeta^{-1}(1/k)$. The following alternatives hold for spatial averaging at a point of order $k$.
+\begin{enumerate}
+\item For $0<j<j_k$ the profile is finite at every positive drop.
+\item At $j=j_k$ it is logarithmic at $x_{\min}(j_k)$ and finite elsewhere.
+\item For $j>j_k$ it has a power divergence on a single interval $x_-(j)<x<x_+(j)$, a logarithm at either end and a finite value outside the closed interval.
+\end{enumerate}
+The endpoints are analytic for $j>j_k$. With $\theta_{xx}$ evaluated at $(x_{\min}(j_k),j_k)$ they satisfy
+$$x_\pm(j)=x_{\min}(j_k)\pm\sqrt{\frac{2\zeta'(j_k)}{\theta_{xx}}}\sqrt{j-j_k}+O(j-j_k)$$
+as $j\downarrow j_k$.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+In the signed coordinate of Theorem \ref{best} the averaged exponent is $y^2-\zeta(j)+1/k$. Its negative set and its zeros give the $3$ assertions by Theorem \ref{flatspot}. For $j>j_k$ the $2$ roots are $y=\pm\sqrt{\zeta(j)-1/k}$, strictly inside the range. The inverse coordinate has derivative $x_y=\sqrt{2/\theta_{xx}}$ at the minimum. Its Taylor expansion in $y,j$ gives the endpoint formulas.
+\end{proof}
+
+The threshold current can also be found by a one variable minimization. We allow any real $k>2$ in the level equation, including the integer orders of spatial averaging. Put $\lambda_k=1-2/k$ and define $Q_k$ by $d(Q_k)=1/\sqrt{\lambda_k}$. The endpoint is unique since $d'/d=2r>0$ and $d$ increases from $1$ to infinity. At fixed $Q$, $A^2+B^2$ decreases strictly from $2$ to $1/d^2$ as $s$ goes from $Q$ to infinity. Hence for $Q>Q_k$ we can define
+$$A^2+B^2=\lambda_k,\qquad s=s_k(Q),\qquad f_k(Q)=n(Q)U(s_k(Q);Q)$$
+with a unique $s_k$ and analytic dependence on both arguments.
+
+\begin{samepage}
+\begin{prop}\label{levelmin}
+For every real $k>2$ the function $f_k$ on $(Q_k,\infty)$ has a unique critical point $Q_{\min}(j_k)$, a nondegenerate global minimum with value $j_k=\zeta^{-1}(1/k)$. Here $f_k$ tends to infinity at both ends.
+\end{prop}
+\end{samepage}
+
+\begin{proof}
+At $Q\downarrow Q_k$ we have $s_k\to\infty$ since the limiting charge sum is reached only at infinite rapidity. At infinity use $f_k>nc$. Write $f(Q,j)=\theta(x(Q,j),j)$ as before. The identity $f(Q,f_k(Q))=-1/k$ with $f_j<0$ shows that $f_k'=0$ exactly when $f_Q=0$. Such a point is the unique minimum of the exponent at its current, and so the current is $j_k$ by Theorem \ref{best}. At this point
+$$f_k''=-\frac{f_{QQ}}{f_j}>0$$
+by Theorem \ref{unimodal}. This proves all assertions.
+\end{proof}
+
+In particular the $2$ endpoints of the divergence interval correspond to the $2$ solutions of $f_k(Q)=j$. The smaller drop comes from the larger rapidity, since $x_Q|_j<0$. Put $v_k>0$ for the solution of $2H(v_k)^2=\lambda_k$, with $H$ the edge profile.
+
+\begin{samepage}
+\begin{cor}
+Write $x_-<x_+$ for the logarithmic drops of order $k\ge3$ at large current. With $Q_k,v_k$ as above,
+$$x_-\to\frac38\Psi(v_k)^2,\qquad x_+\sim\frac{j^2}{2n(Q_k)^2}$$
+as $j\to\infty$. The lower limit is strictly greater than $x_\infty$.
+\end{cor}
+\end{samepage}
+
+\begin{proof}
+At the root with $Q\to\infty$ we have $s_k-Q\to v_k$, by bracketing with fixed displacements and using $A,B\to H$ there. Thus the edge velocity formula gives $u-c\to3\Psi(v_k)/4$. Since $(u-c)_Q|_j=-u/c-\alpha<-3/2$ on the particle branch, $q-Q$ stays bounded. On this interval $u/c\to1$ and $\alpha\to1/2$ uniformly, giving $q-Q\to\Psi(v_k)/2$. Integrate $x_Q=-(1+u/c)(u-c)$ to obtain the first limit. Since $v_k>w_0$, it exceeds $x_\infty$. At the other root $Q\to Q_k$, so $u\sim j/n(Q_k)$ while $C_h=O(j^{2/3})$. The Bernoulli formula gives the stated equivalent.
+\end{proof}
+
+The minimum currents decrease strictly to zero with $k$, by the formula $j_k=\zeta^{-1}(1/k)$.
+
+There is more information when the order is large. It is convenient to consider $h_0=1/k$ as a continuous small parameter in the equation of the level. In this calculation $h_0$ measures the change of exponent caused by spatial averaging.
+
+\begin{samepage}
+\begin{thm}\label{highorder}
+Write $Q_{\min}=Q_{\min}(j_k)$ for the minimizer of $f_k$. As $k\to\infty$ we have
+$$Q_k\sim\frac{\pi}{2k},\qquad Q_{\min}\sim\frac{\pi}{k},\qquad j_k\sim\frac{\sqrt2}{\pi\sqrt k}$$
+and, locally smoothly for $y>1$,
+$$\pi\sqrt{k/2}\ f_k(Q_k y)\longrightarrow \frac{y}{2\sqrt{y-1}}$$
+for the whole rescaled curve.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+As $h_0,Q\to0$ on the level, $s\to\infty$. Otherwise a bounded subsequence would give the limiting sum $1+(1-2\arctan(s)/\pi)^2>1$. Put $v=1/s^2$. By the analytic expansion at the end of Section 6 we have
+$$A^2+B^2=1-4Q/\pi+4v/\pi^2+O((Q+v)^2)$$
+near the origin. Setting $v=0$ gives $Q_k=\pi h_0/2+O(h_0^2)$. The level $A^2+B^2=1-2h_0$ can be solved analytically for $v$ and has the form
+$$v=(Q-Q_k)V(Q,h_0),\qquad V(0,0)=\pi$$
+by factorization at its simple zero. Since $n\sim Q/\pi$ and $U(s)/s\to1$, this gives
+$$f_k(Q)=\frac{Q\,\mathcal L(Q,h_0)}{\sqrt{Q-Q_k}},\qquad \mathcal L(0,0)=\pi^{-3/2}$$
+with $\mathcal L$ analytic and positive near zero. Substitution of $Q=Q_k y$ proves the assertion on compact intervals in $y$, with all fixed orders of derivatives.
+
+The limiting function has derivative $(y-2)/(4(y-1)^{3/2})$. Bracket $2$ with any $2$ nearby arguments. By convergence with first derivatives and Proposition \ref{levelmin} the unique minimizer lies between the corresponding rapidities for all large $k$. Thus $Q_{\min}/Q_k\to2$ and the rescaled minimum tends to $1$, proving both equivalents.
+\end{proof}
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\small,line join=round,line cap=round]
+\draw[black!10,line width=.32pt] (0.00000,0.14615) to (6.15000,0.14615);
+\draw[black!70] (0.00000,0.14615) to (-0.05500,0.14615);
+\node[inner sep=1pt,anchor=east] at (-0.10500,0.14615){$6$};
+\draw[black!10,line width=.32pt] (0.00000,1.02308) to (6.15000,1.02308);
+\draw[black!70] (0.00000,1.02308) to (-0.05500,1.02308);
+\node[inner sep=1pt,anchor=east] at (-0.10500,1.02308){$9$};
+\draw[black!10,line width=.32pt] (0.00000,1.90000) to (6.15000,1.90000);
+\draw[black!70] (0.00000,1.90000) to (-0.05500,1.90000);
+\node[inner sep=1pt,anchor=east] at (-0.10500,1.90000){$12$};
+\draw[black!10,line width=.32pt] (0.00000,2.77692) to (6.15000,2.77692);
+\draw[black!70] (0.00000,2.77692) to (-0.05500,2.77692);
+\node[inner sep=1pt,anchor=east] at (-0.10500,2.77692){$15$};
+\draw[black!10,line width=.32pt] (0.00000,3.65385) to (6.15000,3.65385);
+\draw[black!70] (0.00000,3.65385) to (-0.05500,3.65385);
+\node[inner sep=1pt,anchor=east] at (-0.10500,3.65385){$18$};
+\draw[black!70] (0.46125,0.00000) to (0.46125,-0.05500);
+\node[inner sep=1pt,anchor=north] at (0.46125,-0.09000){$1.2$};
+\draw[black!70] (1.69125,0.00000) to (1.69125,-0.05500);
+\node[inner sep=1pt,anchor=north] at (1.69125,-0.09000){$1.6$};
+\draw[black!70] (2.92125,0.00000) to (2.92125,-0.05500);
+\node[inner sep=1pt,anchor=north] at (2.92125,-0.09000){$2$};
+\draw[black!70] (4.15125,0.00000) to (4.15125,-0.05500);
+\node[inner sep=1pt,anchor=north] at (4.15125,-0.09000){$2.4$};
+\draw[black!70] (5.38125,0.00000) to (5.38125,-0.05500);
+\node[inner sep=1pt,anchor=north] at (5.38125,-0.09000){$2.8$};
+\draw[->,black!72] (0.00000,0.00000) to (6.28000,0.00000);
+\draw[->,black!72] (0.00000,0.00000) to (0.00000,3.93000);
+\node[inner sep=1pt,anchor=west] at (6.35000,0.00000){$Q$};
+\node[inner sep=1pt,anchor=west] at (-0.06000,4.18000){$f_3(Q)$};
+\fill[sea!13] plot coordinates {(0.57111,1.90000) (0.62171,1.55475) (0.67232,1.32312) (0.72293,1.15740) (0.77354,1.03384) (0.82415,0.93915) (0.87476,0.86523) (0.92536,0.80684) (0.97597,0.76042) (1.02658,0.72347) (1.07719,0.69415) (1.12780,0.67112) (1.17841,0.65332) (1.22902,0.63994) (1.27962,0.63036) (1.33023,0.62406) (1.38084,0.62062) (1.43145,0.61971) (1.48206,0.62103) (1.53267,0.62436) (1.58327,0.62949) (1.63388,0.63625) (1.68449,0.64450) (1.73510,0.65411) (1.78571,0.66498) (1.83632,0.67701) (1.88693,0.69012) (1.93753,0.70424) (1.98814,0.71930) (2.03875,0.73525) (2.08936,0.75203) (2.13997,0.76961) (2.19058,0.78794) (2.24119,0.80699) (2.29179,0.82672) (2.34240,0.84711) (2.39301,0.86813) (2.44362,0.88975) (2.49423,0.91196) (2.54484,0.93474) (2.59544,0.95806) (2.64605,0.98191) (2.69666,1.00628) (2.74727,1.03115) (2.79788,1.05652) (2.84849,1.08236) (2.89910,1.10867) (2.94970,1.13544) (3.00031,1.16265) (3.05092,1.19031) (3.10153,1.21841) (3.15214,1.24693) (3.20275,1.27587) (3.25335,1.30523) (3.30396,1.33500) (3.35457,1.36517) (3.40518,1.39574) (3.45579,1.42671) (3.50640,1.45807) (3.55701,1.48982) (3.60761,1.52195) (3.65822,1.55446) (3.70883,1.58735) (3.75944,1.62062) (3.81005,1.65426) (3.86066,1.68827) (3.91127,1.72264) (3.96187,1.75739) (4.01248,1.79250) (4.06309,1.82797) (4.11370,1.86381) (4.16431,1.90000)} to cycle;
+\draw[berry,densely dashed,line width=.9pt] (0.00000,1.90000) to (6.15000,1.90000);
+\draw[berry!65,densely dotted,line width=.7pt] (0.57111,0.00000) to (0.57111,1.90000);
+\draw[berry!65,densely dotted,line width=.7pt] (4.16431,0.00000) to (4.16431,1.90000);
+\draw[sea,line width=1.25pt] plot coordinates {(0.46643,3.80000) (0.46960,3.67697) (0.47278,3.56283) (0.47595,3.45656) (0.47912,3.35734) (0.48229,3.26442) (0.48546,3.17719) (0.48864,3.09510) (0.49181,3.01768) (0.49498,2.94452) (0.49815,2.87525) (0.50132,2.80955) (0.50449,2.74712) (0.50767,2.68773) (0.51084,2.63113) (0.51401,2.57713) (0.51718,2.52554) (0.52035,2.47619) (0.52353,2.42892) (0.52670,2.38362) (0.52987,2.34014) (0.53304,2.29837) (0.53621,2.25821) (0.53939,2.21957) (0.54256,2.18235) (0.54573,2.14648) (0.54890,2.11188) (0.55207,2.07848) (0.55525,2.04621) (0.55842,2.01502) (0.56159,1.98486) (0.56476,1.95566) (0.56793,1.92739) (0.57111,1.90000) (0.57111,1.90000) (0.62171,1.55475) (0.67232,1.32312) (0.72293,1.15740) (0.77354,1.03384) (0.82415,0.93915) (0.87476,0.86523) (0.92536,0.80684) (0.97597,0.76042) (1.02658,0.72347) (1.07719,0.69415) (1.12780,0.67112) (1.17841,0.65332) (1.22902,0.63994) (1.27962,0.63036) (1.33023,0.62406) (1.38084,0.62062) (1.43145,0.61971) (1.48206,0.62103) (1.53267,0.62436) (1.58327,0.62949) (1.63388,0.63625) (1.68449,0.64450) (1.73510,0.65411) (1.78571,0.66498) (1.83632,0.67701) (1.88693,0.69012) (1.93753,0.70424) (1.98814,0.71930) (2.03875,0.73525) (2.08936,0.75203) (2.13997,0.76961) (2.19058,0.78794) (2.24119,0.80699) (2.29179,0.82672) (2.34240,0.84711) (2.39301,0.86813) (2.44362,0.88975) (2.49423,0.91196) (2.54484,0.93474) (2.59544,0.95806) (2.64605,0.98191) (2.69666,1.00628) (2.74727,1.03115) (2.79788,1.05652) (2.84849,1.08236) (2.89910,1.10867) (2.94970,1.13544) (3.00031,1.16265) (3.05092,1.19031) (3.10153,1.21841) (3.15214,1.24693) (3.20275,1.27587) (3.25335,1.30523) (3.30396,1.33500) (3.35457,1.36517) (3.40518,1.39574) (3.45579,1.42671) (3.50640,1.45807) (3.55701,1.48982) (3.60761,1.52195) (3.65822,1.55446) (3.70883,1.58735) (3.75944,1.62062) (3.81005,1.65426) (3.86066,1.68827) (3.91127,1.72264) (3.96187,1.75739) (4.01248,1.79250) (4.06309,1.82797) (4.11370,1.86381) (4.16431,1.90000) (4.16431,1.90000) (4.23278,1.94954) (4.30125,1.99974) (4.36972,2.05058) (4.43820,2.10208) (4.50667,2.15422) (4.57514,2.20701) (4.64361,2.26045) (4.71208,2.31452) (4.78056,2.36924) (4.84903,2.42460) (4.91750,2.48061) (4.98597,2.53725) (5.05445,2.59453) (5.12292,2.65246) (5.19139,2.71102) (5.25986,2.77023) (5.32833,2.83007) (5.39681,2.89056) (5.46528,2.95169) (5.53375,3.01346) (5.60222,3.07587) (5.67069,3.13893) (5.73917,3.20264) (5.80764,3.26698) (5.87611,3.33198) (5.94458,3.39763) (6.01306,3.46392) (6.08153,3.53086) (6.15000,3.59846)};
+\filldraw[fill=berry,draw=white,line width=.65pt] (0.57111,1.90000) circle (2.1pt);
+\filldraw[fill=berry,draw=white,line width=.65pt] (4.16431,1.90000) circle (2.1pt);
+\filldraw[fill=night,draw=white,line width=.65pt] (1.42591,0.61970) circle (2.1pt);
+\node[inner sep=1pt,night,anchor=north] at (1.42591,0.49970){$j_3$};
+\node[inner sep=1pt,berry,anchor=north east] at (6.11925,1.79000){$j=12$};
+\begin{scope}[xshift=8cm]
+\draw[black!10,line width=.32pt] (0.00000,0.33745) to (6.27000,0.33745);
+\draw[black!70] (0.00000,0.33745) to (-0.05500,0.33745);
+\node[inner sep=1pt,anchor=east] at (-0.10500,0.33745){$1$};
+\draw[black!10,line width=.32pt] (0.00000,1.07104) to (6.27000,1.07104);
+\draw[black!70] (0.00000,1.07104) to (-0.05500,1.07104);
+\node[inner sep=1pt,anchor=east] at (-0.10500,1.07104){$1.5$};
+\draw[black!10,line width=.32pt] (0.00000,1.80463) to (6.27000,1.80463);
+\draw[black!70] (0.00000,1.80463) to (-0.05500,1.80463);
+\node[inner sep=1pt,anchor=east] at (-0.10500,1.80463){$2$};
+\draw[black!10,line width=.32pt] (0.00000,2.53822) to (6.27000,2.53822);
+\draw[black!70] (0.00000,2.53822) to (-0.05500,2.53822);
+\node[inner sep=1pt,anchor=east] at (-0.10500,2.53822){$2.5$};
+\draw[black!10,line width=.32pt] (0.00000,3.27181) to (6.27000,3.27181);
+\draw[black!70] (0.00000,3.27181) to (-0.05500,3.27181);
+\node[inner sep=1pt,anchor=east] at (-0.10500,3.27181){$3$};
+\draw[black!70] (0.19671,0.00000) to (0.19671,-0.05500);
+\node[inner sep=1pt,anchor=north] at (0.19671,-0.09000){$1$};
+\draw[black!70] (1.42612,0.00000) to (1.42612,-0.05500);
+\node[inner sep=1pt,anchor=north] at (1.42612,-0.09000){$1.5$};
+\draw[black!70] (2.65553,0.00000) to (2.65553,-0.05500);
+\node[inner sep=1pt,anchor=north] at (2.65553,-0.09000){$2$};
+\draw[black!70] (3.88494,0.00000) to (3.88494,-0.05500);
+\node[inner sep=1pt,anchor=north] at (3.88494,-0.09000){$2.5$};
+\draw[black!70] (5.11435,0.00000) to (5.11435,-0.05500);
+\node[inner sep=1pt,anchor=north] at (5.11435,-0.09000){$3$};
+\draw[->,black!72] (0.00000,0.00000) to (6.40000,0.00000);
+\draw[->,black!72] (0.00000,0.00000) to (0.00000,3.93000);
+\node[inner sep=1pt,anchor=west] at (6.47000,0.00000){$y$};
+\node[inner sep=1pt,anchor=west] at (-0.06000,4.18000){$\pi\sqrt{k/2}\,f_k(Q_k y)$};
+\draw[berry,line width=1.08pt] plot coordinates {(0.39246,3.80000) (0.40060,3.71977) (0.40909,3.64159) (0.41793,3.56543) (0.42714,3.49125) (0.43673,3.41904) (0.44672,3.34875) (0.45712,3.28038) (0.46796,3.21388) (0.47925,3.14924) (0.49101,3.08643) (0.50326,3.02543) (0.51602,2.96622) (0.52931,2.90877) (0.54315,2.85308) (0.55757,2.79911) (0.57259,2.74685) (0.58824,2.69629) (0.60453,2.64741) (0.62150,2.60019) (0.63918,2.55462) (0.65760,2.51069) (0.67678,2.46839) (0.69676,2.42771) (0.71758,2.38863) (0.73926,2.35116) (0.76184,2.31528) (0.78536,2.28100) (0.80986,2.24830) (0.83538,2.21718) (0.86196,2.18764) (0.88965,2.15970) (0.91849,2.13333) (0.94853,2.10856) (0.97982,2.08538) (1.01241,2.06381) (1.04636,2.04385) (1.08172,2.02551) (1.11856,2.00881) (1.15693,1.99377) (1.19689,1.98039) (1.23852,1.96871) (1.28188,1.95874) (1.32704,1.95051) (1.37409,1.94405) (1.42309,1.93939) (1.47413,1.93656) (1.52730,1.93561) (1.52730,1.93561) (1.62694,1.93866) (1.72658,1.94715) (1.82622,1.96029) (1.92586,1.97744) (2.02550,1.99809) (2.12514,2.02183) (2.22478,2.04833) (2.32442,2.07732) (2.42406,2.10857) (2.52370,2.14188) (2.62335,2.17710) (2.72299,2.21408) (2.82263,2.25271) (2.92227,2.29289) (3.02191,2.33453) (3.12155,2.37756) (3.22119,2.42190) (3.32083,2.46751) (3.42047,2.51433) (3.52011,2.56231) (3.61975,2.61142) (3.71939,2.66163) (3.81903,2.71289) (3.91867,2.76519) (4.01831,2.81850) (4.11795,2.87280) (4.21759,2.92807) (4.31723,2.98429) (4.41687,3.04144) (4.51651,3.09951) (4.61615,3.15850) (4.71579,3.21838) (4.81543,3.27915) (4.91507,3.34079) (5.01471,3.40331) (5.11435,3.46669)};
+\filldraw[fill=berry,draw=white,line width=.65pt] (1.52730,1.93561) circle (2.1pt);
+\node[inner sep=1pt,berry,anchor=west,font=\footnotesize] at (5.19935,3.46669){$k=10$};
+\draw[gold,line width=1.08pt] plot coordinates {(0.29712,3.80000) (0.30334,3.66716) (0.30996,3.53866) (0.31698,3.41441) (0.32445,3.29428) (0.33237,3.17817) (0.34079,3.06597) (0.34972,2.95759) (0.35922,2.85292) (0.36930,2.75188) (0.38000,2.65437) (0.39137,2.56031) (0.40345,2.46961) (0.41627,2.38219) (0.42990,2.29799) (0.44436,2.21691) (0.45972,2.13890) (0.47604,2.06388) (0.49337,1.99179) (0.51177,1.92257) (0.53132,1.85616) (0.55207,1.79250) (0.57412,1.73154) (0.59753,1.67323) (0.62239,1.61753) (0.64880,1.56439) (0.67685,1.51376) (0.70663,1.46562) (0.73826,1.41992) (0.77186,1.37663) (0.80753,1.33572) (0.84543,1.29718) (0.88567,1.26096) (0.92841,1.22707) (0.97380,1.19547) (1.02200,1.16616) (1.07320,1.13912) (1.12757,1.11436) (1.18532,1.09187) (1.24664,1.07166) (1.31177,1.05373) (1.38094,1.03810) (1.45441,1.02478) (1.53243,1.01381) (1.61529,1.00519) (1.70328,0.99899) (1.79674,0.99522) (1.89600,0.99396) (1.89600,0.99396) (1.98540,0.99489) (2.07480,0.99754) (2.16419,1.00169) (2.25359,1.00718) (2.34299,1.01387) (2.43239,1.02164) (2.52179,1.03037) (2.61119,1.03998) (2.70059,1.05040) (2.78999,1.06155) (2.87938,1.07338) (2.96878,1.08583) (3.05818,1.09885) (3.14758,1.11242) (3.23698,1.12649) (3.32638,1.14103) (3.41578,1.15601) (3.50518,1.17140) (3.59457,1.18720) (3.68397,1.20336) (3.77337,1.21988) (3.86277,1.23674) (3.95217,1.25392) (4.04157,1.27141) (4.13097,1.28920) (4.22037,1.30727) (4.30976,1.32563) (4.39916,1.34424) (4.48856,1.36312) (4.57796,1.38224) (4.66736,1.40161) (4.75676,1.42122) (4.84616,1.44105) (4.93556,1.46111) (5.02495,1.48139) (5.11435,1.50189)};
+\filldraw[fill=gold,draw=white,line width=.65pt] (1.89600,0.99396) circle (2.1pt);
+\node[inner sep=1pt,gold,anchor=west,font=\footnotesize] at (5.19935,1.50189){$k=20$};
+\draw[sea,line width=1.08pt] plot coordinates {(0.26787,3.80000) (0.27314,3.63737) (0.27881,3.48084) (0.28489,3.33020) (0.29143,3.18527) (0.29845,3.04586) (0.30599,2.91179) (0.31409,2.78289) (0.32279,2.65900) (0.33213,2.53995) (0.34217,2.42560) (0.35295,2.31580) (0.36453,2.21042) (0.37697,2.10931) (0.39033,2.01235) (0.40469,1.91942) (0.42010,1.83040) (0.43666,1.74517) (0.45445,1.66363) (0.47355,1.58568) (0.49407,1.51122) (0.51611,1.44016) (0.53978,1.37240) (0.56521,1.30786) (0.59252,1.24647) (0.62186,1.18814) (0.65337,1.13282) (0.68722,1.08042) (0.72358,1.03089) (0.76263,0.98416) (0.80458,0.94020) (0.84963,0.89893) (0.89803,0.86032) (0.95001,0.82433) (1.00584,0.79092) (1.06581,0.76005) (1.13023,0.73170) (1.19942,0.70583) (1.27375,0.68244) (1.35357,0.66150) (1.43932,0.64300) (1.53142,0.62693) (1.63035,0.61331) (1.73661,0.60212) (1.85075,0.59338) (1.97335,0.58711) (2.10503,0.58332) (2.24647,0.58205) (2.24647,0.58205) (2.32614,0.58241) (2.40580,0.58346) (2.48546,0.58511) (2.56513,0.58732) (2.64479,0.59003) (2.72445,0.59321) (2.80412,0.59680) (2.88378,0.60077) (2.96344,0.60510) (3.04311,0.60975) (3.12277,0.61471) (3.20243,0.61993) (3.28210,0.62542) (3.36176,0.63114) (3.44142,0.63708) (3.52109,0.64323) (3.60075,0.64956) (3.68041,0.65608) (3.76008,0.66277) (3.83974,0.66961) (3.91940,0.67660) (3.99907,0.68373) (4.07873,0.69099) (4.15839,0.69837) (4.23806,0.70586) (4.31772,0.71347) (4.39738,0.72118) (4.47705,0.72899) (4.55671,0.73689) (4.63637,0.74488) (4.71604,0.75296) (4.79570,0.76111) (4.87536,0.76934) (4.95503,0.77764) (5.03469,0.78602) (5.11435,0.79445)};
+\filldraw[fill=sea,draw=white,line width=.65pt] (2.24647,0.58205) circle (2.1pt);
+\node[inner sep=1pt,sea,anchor=west,font=\footnotesize] at (5.19935,0.79445){$k=50$};
+\draw[night,densely dashed,line width=1pt] plot coordinates {(0.25371,3.80000) (0.25846,3.61543) (0.26361,3.43848) (0.26919,3.26885) (0.27523,3.10627) (0.28178,2.95049) (0.28888,2.80125) (0.29656,2.65832) (0.30489,2.52147) (0.31391,2.39047) (0.32368,2.26511) (0.33427,2.14520) (0.34574,2.03055) (0.35817,1.92096) (0.37164,1.81627) (0.38622,1.71630) (0.40203,1.62089) (0.41915,1.52990) (0.43770,1.44317) (0.45779,1.36057) (0.47956,1.28197) (0.50315,1.20723) (0.52870,1.13624) (0.55639,1.06889) (0.58638,1.00506) (0.61888,0.94465) (0.65408,0.88758) (0.69222,0.83373) (0.73354,0.78304) (0.77830,0.73542) (0.82680,0.69078) (0.87934,0.64907) (0.93626,0.61021) (0.99793,0.57414) (1.06475,0.54080) (1.13713,0.51015) (1.21555,0.48212) (1.30051,0.45668) (1.39255,0.43378) (1.49227,0.41339) (1.60030,0.39548) (1.71734,0.38001) (1.84414,0.36696) (1.98152,0.35632) (2.13035,0.34805) (2.29159,0.34216) (2.46628,0.33863) (2.65553,0.33745) (2.65553,0.33745) (2.72383,0.33759) (2.79213,0.33799) (2.86043,0.33863) (2.92873,0.33949) (2.99703,0.34055) (3.06533,0.34181) (3.13363,0.34325) (3.20193,0.34484) (3.27024,0.34659) (3.33854,0.34848) (3.40684,0.35051) (3.47514,0.35266) (3.54344,0.35492) (3.61174,0.35729) (3.68004,0.35976) (3.74834,0.36232) (3.81664,0.36497) (3.88494,0.36771) (3.95324,0.37052) (4.02154,0.37340) (4.08984,0.37635) (4.15814,0.37936) (4.22644,0.38244) (4.29475,0.38557) (4.36305,0.38875) (4.43135,0.39198) (4.49965,0.39526) (4.56795,0.39858) (4.63625,0.40195) (4.70455,0.40535) (4.77285,0.40879) (4.84115,0.41226) (4.90945,0.41576) (4.97775,0.41930) (5.04605,0.42286) (5.11435,0.42645)};
+\filldraw[fill=night,draw=white,line width=.65pt] (2.65553,0.33745) circle (2.1pt);
+\node[inner sep=1pt,night,anchor=west,font=\footnotesize] at (5.19935,0.42645){$k=\infty$};
+\end{scope}
+\end{tikzpicture}\par\smallskip
+\small Figure 1. On the left the graph of $f_3$ and the interval cut out by $j=12$. On the right the rescaled level currents of Theorem \ref{highorder} and their limiting curve.
+\end{minipage}\end{center}
+
+In Figure 1 the line $j=12$ meets the graph of $f_3$ at $2$ points. Between them the averaged line at a cubic stationary point has a power divergence. In the rescaled coordinates on the right, the minima approach $(2,1)$. Inverting the large order formula gives the small current limit.
+
+\begin{samepage}
+\begin{cor}
+The position and value of the minimum satisfy
+$$x_{\min}\sim\frac{2}{\pi^4j^2},\qquad
+\min_{x>0}\theta(x,j)\sim-\frac{\pi^2}2 j^2$$
+as $j\downarrow0$. Thus $x_{\min}/x_*\to4$ at this end of the current range.
+\end{cor}
+\end{samepage}
+
+\begin{proof}
+Put $k=1/\zeta(j)$, so $j_k=j$. As $j\downarrow0$ we have $k\to\infty$ and $h_0=1/k\sim\pi^2j^2/2$ by Theorem \ref{highorder}. At the minimum $n\sim Q_{\min}/\pi\sim h_0$, so $u\sim 2/(\pi^2j)$. The kinetic term dominates the Bernoulli formula and gives the position.
+\end{proof}
+
+At large current both charges enter the leading term.
+
+\begin{samepage}
+\begin{thm}\label{bulkminimum}
+Let $y_0$ be the unique root greater than $1$ of
+$$2y^3-23y^2+10y-1=0$$
+and put $M_0=2\sqrt{y_0}-1/\sqrt{y_0}$. At the minimum $M\to M_0$ and
+$$\begin{aligned}
+ x_{\min}/j^{2/3}&\to M_0^{-2/3}+\tfrac12 M_0^{4/3}-\tfrac32\\
+ j^{1/3}\left(\tfrac12+\min_{x>0}\theta(x,j)\right)&\to
+ \frac{M_0^{1/3}}{2\pi}\frac{y_0+1}{y_0-1}
+\end{aligned}$$
+as $j\to\infty$. In all $3$ limits the errors are $O(j^{-1/3})$.
+\end{thm}
+\end{samepage}
+
+\begin{proof}
+Use $L=j^{1/3}$ and $r=\sqrt n/L$ as a coordinate, decreasing as $x$ increases. Its upper limit at the sonic point tends to $1$ since $c\sim\sqrt n$. For $r$ in a compact subinterval of $(0,1)$ put $v=s/(2\sqrt n)$ and $w=\sqrt{v^2-1}$ in the exterior range $v>1$.
+
+We recall the exterior estimate of \cite[Section 10]{III} in the form
+$$P=2\sqrt n\,w+O(1),\qquad Z=P_s=\frac vw+O(1/L),\qquad W=P-nP_n=\sqrt n\,\frac{2v^2-1}{w}+O(1)$$
+where $P_n$ holds $s$ fixed. The estimates hold with any fixed number of derivatives on compact $(r,v)$ rectangles away from $r=0$, $v=1$. Indeed the first estimate there has this differentiated form and we use $\partial_s=(2\sqrt n)^{-1}\partial_v$ and $n\partial_n|_s=(r\partial_r-v\partial_v)/2$ at fixed $L$. The identity for $W$ follows from $P_Q=(P-W)/c$.
+
+Consequently $U/\sqrt n\to2v-1/v$ and the turn condition is $U/\sqrt n=r^{-3}$. Bracket first with $2$ fixed exterior values of $v$ and then differentiate implicitly. We get $v\to v(r)$ in $C^2$ on the compact $r$ intervals, where $2v(r)-1/v(r)=r^{-3}$. With $d^2\sim\pi\sqrt n$ and $B=(W-P)/(cd)$ we have
+$$L(\theta+1/2)=\frac{L}{2d^2}\left[Z^2+\left(\frac{W-P}{c}\right)^2\right]
+\longrightarrow\frac{1}{2\pi r}\frac{v(r)^2+1}{v(r)^2-1}$$
+in $C^2$, using the differentiated sound law of \cite{I,III}. Also $x/L^2\to r^2+1/(2r^4)-3/2$ by the Bernoulli formula.
+
+Write $y=v(r)^2$. Differentiating the logarithm of the limiting expression in $y$ gives
+$$\frac{2y+1}{6y(2y-1)}-\frac{2}{y^2-1}$$
+whose numerator over the common denominator is the stated polynomial. After shifting $y$ by $1$ the coefficients in descending order are $2,-17,-30,-12$, so there is exactly one positive shifted root and it is simple. The limiting function therefore has a unique nondegenerate minimum. Convergence with first derivatives gives a stationary point near the limiting one by bracketing, and it is the only one by Theorem \ref{unimodal}. For the errors, $c=\sqrt n+O(1)$ and $\mu_{\rm ch}=n+O(\sqrt n)$ with logarithmic derivatives by \cite{III}, so the sonic value of $r$ is $1+O(1/L)$. The compact estimates for the scaled exponent and drop have errors $O(1/L)$ with first derivatives. Applying the mean value theorem to the limiting derivative shows that the minimizing $r$ differs from $M_0^{-1/3}$ by $O(1/L)$, giving the stated rates.
+\end{proof}
+
+Numerically $M_0\simeq6.34801$ and the $2$ scaled limits are $4.66865$ and $0.35333$. Thus $x_{\min}$ grows unboundedly while $x_*$ remains bounded.
+
+When the guide reaches the minimum, its exponent alone gives $j$ by Theorem \ref{best}. At a known physical drop $D_0>0$ measure $R=B_{\rm I}(D_0)/D_0$. Compatibility means $1<R<d(q(j))$, since $F(x,j)$ decreases with strictly negative derivative from $d(q)$ to $1$ by averaging $z$. Solve $F(x,j)=R$ and set $S=D_0/x$. Then $g=\hbar\sqrt{S/m}$ and $J=Sj/\hbar$ give a real analytic inverse in both data.
+
+\section{The rubidium example}
+
+We return to physical units and ask how far apart the various levels are for the guide considered in \cite{III}. We use the nominal inside speeds of Steinhauer \cite{S}, $u_i=1.02$ mm/s and $c_i=0.25$ mm/s. They fix one uniform state once the coupling is given. As in \cite{IV,III}, we take $m=1.44316\cdot10^{-25}$ kg, $f_\perp=140$ Hz and the scattering length $a_s=5.3$ nm used by Fang, Johnson, Roscilde and Bouchoule \cite{Fang}. We fix the coupling at the leading value of Olshanii \cite{O},
+$$v_g=g/\hbar=4\pi f_\perp a_s,\qquad v_g\simeq9.32425\cdot10^{-6}\ {\rm m/s},\qquad S/h\simeq0.0189359\ {\rm Hz}$$
+where $h=2\pi\hbar$. These choices specify the strictly one-dimensional example.
+
+First solve $c(Q_i)=c_i/v_g$ in the units of the gas. We obtain $Q_i\simeq52.68473$ and $j=n(Q_i)u_i/v_g\simeq79107.35$, giving $J\simeq9412.02$ atoms per second. We keep this current and put the gas in a smooth guide. The nominal outside fit would instead give about $11474$ atoms per second \cite{III}. We use no interpolation between the fits.
+
+The equation $n(q)c(q)=j$ gives $q\simeq84.73588$, while $j_*(Q_*)=j$ gives $Q_*\simeq84.34206$. We give speeds in mm/s, densities in atoms per micrometer and energies divided by $h$ in Hz. The digits illustrate calculations within the model.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|rrrrrr|}
+\hline
+State&$n$&$c$&$u$&$M$&$D/h$&$B_{\rm I}/h$\\
+\hline
+Sonic&23.54330&0.399775&0.399775&1&0&0\\
+Critical&23.32755&0.397935&0.403472&1.013914&0.004442&0.040638\\
+\hline
+\end{tabular}\par\smallskip
+\small Table 1. The sonic state and the first divergent particle peak at the same current.
+\end{minipage}\end{center}
+
+Using the unrounded values in Table 1, the sound speed falls by $1.839$ micrometers per second while the flow speed rises by $3.698$ micrometers per second. Together these changes give $u_*-c_*\simeq5.537$ micrometers per second at the logarithm.
+
+Here $\gamma_h\simeq0.000541982$ and $\gamma_*\simeq0.000546995$. The relative decrease $1-c_*/c_h$ is about $0.00460$. The weak coupling formula of Theorem \ref{soundgap} gives about $0.00459$. The value $M_*\simeq1.0222$ in \cite{IV} uses the density of the inside fit held fixed throughout the variation of speed. That density is much smaller than the density at our crossing.
+
+For $D(X)=a_0X^2$ put $r=|X|/|X_*|$ on the supersonic side. Then $D=D_*r^2$, so we can plot both speeds and the exponent without a choice of $a_0$.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize,line join=round]
+\begin{scope}[xshift=0.00cm]
+\fill[sea!5] (0,0) rectangle (3,4);
+\fill[berry!5] (3,0) rectangle (6,4);
+\draw[black!20] (0,0) rectangle (6,4);
+\draw[black!15] (0,0)--(0,4);
+\node[below] at (0,0) {$0$};
+\draw[black!15] (1.5,0)--(1.5,4);
+\node[below] at (1.5,0) {$0.5$};
+\draw[black!15] (3,0)--(3,4);
+\node[below] at (3,0) {$1$};
+\draw[black!15] (4.5,0)--(4.5,4);
+\node[below] at (4.5,0) {$1.5$};
+\draw[black!15] (6,0)--(6,4);
+\node[below] at (6,0) {$2$};
+\draw[black!45,dashed] (3,0)--(3,4);
+\node at (3,-.74) {$|X|/|X_*|$};
+\node at (3,4.35) {Speed in mm/s};
+\draw[black!15] (0,0.3077)--(6,0.3077) node[left,pos=0,black] {$0.396$};
+\draw[black!15] (0,1.2308)--(6,1.2308) node[left,pos=0,black] {$0.399$};
+\draw[black!15] (0,2.1538)--(6,2.1538) node[left,pos=0,black] {$0.402$};
+\draw[black!15] (0,3.0769)--(6,3.0769) node[left,pos=0,black] {$0.405$};
+\draw[sea,line width=1.1pt] plot coordinates {
+(0.00002,1.46915)
+(0.12454,1.44557)
+(0.24912,1.42198)
+(0.37374,1.39840)
+(0.49840,1.37482)
+(0.62310,1.35124)
+(0.74784,1.32765)
+(0.87262,1.30407)
+(0.99744,1.28049)
+(1.12230,1.25691)
+(1.24719,1.23332)
+(1.37213,1.20974)
+(1.49711,1.18616)
+(1.62213,1.16257)
+(1.74719,1.13899)
+(1.87229,1.11541)
+(1.99743,1.09183)
+(2.12261,1.06824)
+(2.24783,1.04466)
+(2.37309,1.02108)
+(2.49839,0.99750)
+(2.62373,0.97391)
+(2.74912,0.95033)
+(2.87454,0.92675)
+(3.00000,0.90317)
+(3.12550,0.87958)
+(3.25105,0.85600)
+(3.37663,0.83242)
+(3.50225,0.80884)
+(3.62792,0.78525)
+(3.75363,0.76167)
+(3.87937,0.73809)
+(4.00516,0.71450)
+(4.13099,0.69092)
+(4.25686,0.66734)
+(4.38277,0.64376)
+(4.50872,0.62017)
+(4.63471,0.59659)
+(4.76074,0.57301)
+(4.88681,0.54943)
+(5.01292,0.52584)
+(5.13908,0.50226)
+(5.26528,0.47868)
+(5.39151,0.45509)
+(5.51779,0.43151)
+(5.64411,0.40793)
+(5.77047,0.38435)
+(5.89687,0.36076)
+(6.02331,0.33718)
+};
+\fill[sea] (3,0.90317) circle (1.9pt);
+\draw[berry,line width=1.1pt] plot coordinates {
+(0.00002,1.46915)
+(0.12454,1.51624)
+(0.24912,1.56336)
+(0.37374,1.61050)
+(0.49840,1.65767)
+(0.62310,1.70487)
+(0.74784,1.75210)
+(0.87262,1.79935)
+(0.99744,1.84663)
+(1.12230,1.89394)
+(1.24719,1.94128)
+(1.37213,1.98864)
+(1.49711,2.03603)
+(1.62213,2.08345)
+(1.74719,2.13089)
+(1.87229,2.17836)
+(1.99743,2.22586)
+(2.12261,2.27339)
+(2.24783,2.32094)
+(2.37309,2.36852)
+(2.49839,2.41613)
+(2.62373,2.46377)
+(2.74912,2.51143)
+(2.87454,2.55912)
+(3.00000,2.60684)
+(3.12550,2.65459)
+(3.25105,2.70236)
+(3.37663,2.75016)
+(3.50225,2.79799)
+(3.62792,2.84585)
+(3.75363,2.89373)
+(3.87937,2.94164)
+(4.00516,2.98958)
+(4.13099,3.03755)
+(4.25686,3.08555)
+(4.38277,3.13357)
+(4.50872,3.18162)
+(4.63471,3.22970)
+(4.76074,3.27780)
+(4.88681,3.32594)
+(5.01292,3.37410)
+(5.13908,3.42229)
+(5.26528,3.47051)
+(5.39151,3.51875)
+(5.51779,3.56703)
+(5.64411,3.61533)
+(5.77047,3.66366)
+(5.89687,3.71202)
+(6.02331,3.76040)
+};
+\fill[berry] (3,2.60684) circle (1.9pt);
+\node[sea] at (5.45,.75) {$c$};
+\node[berry] at (5.45,3.15) {$u$};
+\end{scope}
+\begin{scope}[xshift=7.70cm]
+\fill[sea!5] (0,0) rectangle (3,4);
+\fill[berry!5] (3,0) rectangle (6,4);
+\draw[black!20] (0,0) rectangle (6,4);
+\draw[black!15] (0,0)--(0,4);
+\node[below] at (0,0) {$0$};
+\draw[black!15] (1.5,0)--(1.5,4);
+\node[below] at (1.5,0) {$0.5$};
+\draw[black!15] (3,0)--(3,4);
+\node[below] at (3,0) {$1$};
+\draw[black!15] (4.5,0)--(4.5,4);
+\node[below] at (4.5,0) {$1.5$};
+\draw[black!15] (6,0)--(6,4);
+\node[below] at (6,0) {$2$};
+\draw[black!45,dashed] (3,0)--(3,4);
+\node at (3,-.74) {$|X|/|X_*|$};
+\node at (3,4.35) {Local exponent $\theta$};
+\draw[black!15] (0,0.5000)--(6,0.5000) node[left,pos=0,black] {$-0.2$};
+\draw[black!45] (0,1.5000)--(6,1.5000) node[left,pos=0,black] {$0$};
+\draw[black!15] (0,2.5000)--(6,2.5000) node[left,pos=0,black] {$0.2$};
+\draw[black!15] (0,3.5000)--(6,3.5000) node[left,pos=0,black] {$0.4$};
+\draw[night,line width=1.1pt] plot coordinates {
+(0.00002,4.00000)
+(0.12454,3.83226)
+(0.24912,3.67167)
+(0.37374,3.51805)
+(0.49840,3.37124)
+(0.62310,3.23100)
+(0.74784,3.09712)
+(0.87262,2.96935)
+(0.99744,2.84743)
+(1.12230,2.73113)
+(1.24719,2.62018)
+(1.37213,2.51433)
+(1.49711,2.41333)
+(1.62213,2.31693)
+(1.74719,2.22491)
+(1.87229,2.13704)
+(1.99743,2.05310)
+(2.12261,1.97287)
+(2.24783,1.89617)
+(2.37309,1.82280)
+(2.49839,1.75258)
+(2.62373,1.68535)
+(2.74912,1.62094)
+(2.87454,1.55921)
+(3.00000,1.50000)
+(3.12550,1.44319)
+(3.25105,1.38865)
+(3.37663,1.33626)
+(3.50225,1.28590)
+(3.62792,1.23748)
+(3.75363,1.19089)
+(3.87937,1.14604)
+(4.00516,1.10285)
+(4.13099,1.06122)
+(4.25686,1.02109)
+(4.38277,0.98237)
+(4.50872,0.94501)
+(4.63471,0.90893)
+(4.76074,0.87408)
+(4.88681,0.84039)
+(5.01292,0.80782)
+(5.13908,0.77631)
+(5.26528,0.74581)
+(5.39151,0.71628)
+(5.51779,0.68768)
+(5.64411,0.65996)
+(5.77047,0.63308)
+(5.89687,0.60702)
+(6.02331,0.58173)
+};
+\fill[night] (3,1.50000) circle (1.9pt);
+\end{scope}
+\end{tikzpicture}
+\par\smallskip
+\small Figure 2. Flow and sound speeds and the exponent of the particle peak. The sonic point is at $r=0$ and the logarithmic peak at $r=1$. The exponent at zero is the one-sided limit.
+\end{minipage}\end{center}
+
+The dimensionless drop is $x_*\simeq0.2345775$, already quite close to $x_\infty\simeq0.2332608$. The position and local slopes are
+$$\begin{aligned}
+ |X_*|&\simeq0.484332\sqrt{S/a_0},&
+ |(u-c)'(0)|\,|X_*|&\simeq5.53270\ \mu{\rm m/s}\\
+ \left.\frac{d\theta}{dr}\right|_{1}&\simeq-0.277265,&
+ \left.\frac{d(B_{\rm I}/h)}{dr}\right|_{1}&\simeq0.073042\ {\rm Hz}
+\end{aligned}$$
+by $dx/dr=2x_*r$, $\theta_x\simeq-0.590988$ and $z_*\simeq8.22185$. For example, an interval of length $0.01|X_*|$ produces a drift of about $0.73$ mHz to first order. The turning wave number at the transition is about $0.08293$ per micrometer, corresponding to a wavelength of $75.77$ micrometers. The current alone fixes neither the physical length $|X_*|$ nor the accuracy with which a local spectrum represents the gas in a given guide.
+
+For the symmetric cusp we solve $G=1/2$ at the same $j$. The small chiral exponent at the logarithmic transition is $b\simeq2.66598\cdot10^{-6}$. We take the differences before rounding.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|rrr|}
+\hline
+State&$M$&$D/h$ in Hz&$B_{\rm I}/h$ in Hz\\
+\hline
+Symmetric cusp&1.013913909&0.00444176614&0.04063618083\\
+Logarithm&1.013914178&0.00444193697&0.04063758540\\
+\hline
+\end{tabular}\par\smallskip
+\small Table 2. The $2$ spectral levels in the nominal guide.
+\end{minipage}\end{center}
+
+The gaps in drop and turning energy divided by $h$ are about $0.170834$ and $1.40457$ microhertz. For the quadratic drop the positions differ by only $0.00001923|X_*|$. This makes symmetry a poor test for divergence.
+
+The temperature scale is small too. At the logarithm $B_{\rm I}/k_B\simeq1.95$ pK, whereas $k_B T/h\simeq20.84$ Hz at $T=1$ nK. The reciprocals of the turning frequency and the frequency gap in Table 2 are about $24.6$ seconds and $8.24$ days, respectively. These are time scales obtained by conversion of units. Our zero temperature model gives neither a thermal line width nor a required observation time.
+
+For Theorem \ref{onefrequency} use $D_*/h$ from Table 2. At the drop $D_0/h=0.01$ Hz of \cite{III} we compute a frequency of $0.08332355$ Hz. Inverting the unrounded pair gives
+$$g/\hbar\simeq9.324247\cdot10^{-6}\ {\rm m/s},\qquad J\simeq9412.0171\ {\rm s}^{-1}$$
+without either speed as input. For Theorem \ref{robustreading} we find $D_{\rm r}/D_*\simeq6.91794$, $D_{\rm r}/h\simeq0.0307291$ Hz and $B_{\rm I}(D_{\rm r})/h\simeq0.216861$ Hz.
+
+At the inside fit $\theta\simeq-0.491211$. The unique minimum occurs at $Q\simeq45.26108$, with $M\simeq6.38350$, $\theta\simeq-0.491795$ and $D/h\simeq163.6005$ Hz. The scaled values of Theorem \ref{bulkminimum} are $4.68836$ and $0.352234$.
+
+The programs use floating point arithmetic. In \texttt{threshold.py} we use Gauss-Legendre quadrature on $[-Q,Q]$ and split the linear equations by reflection. With positive nodes $t_i$ and weights $w_i$ the matrices on the half interval are
+$$\delta_{ij}-\sqrt{w_iw_j}\,[k(t_i-t_j)\pm k(t_i+t_j)]$$
+for even and odd functions respectively. In addition to $Z,W$ we solve for the resolvent columns and the dressed function $e_2=(1-\mathcal K)^{-1}(s^2/2)$. The chemical potential is $e_2(Q)/d$, since $e_2-\mu_{\rm ch}Z$ vanishes at the edge and has derivative $W$ in rapidity by integration by parts. Differentiating its zero in $Q$ gives $\mu_{\rm ch}'=c$, with initial value zero.
+
+Orders $1500$ and $1800$ agree to the digits displayed in Table 1. We also integrate $x_Q=c-u^2/c$ and $z x_Q$ between the $2$ close endpoints to check the gaps directly. For the inverse we vary the critical $Q$, solve for the sonic and reading states at its current, and match the second frequency. The relative errors in the recovered parameters are below $10^{-7}$ in this numerical test. The program \texttt{minimum.py} checks the stationary exponent and generates Figure 2.
+
+In \texttt{limits.py} we evaluate $H,T,I$ by numerical inversion of the Laplace transform in \cite{III}, dividing it by the transform variable once for each integration. The Talbot and Cohen methods agree to the digits quoted for $x_{\rm r\infty}$ and $x_{\rm r\infty}/x_\infty$. For Conjecture \ref{decdrop} we solve $\theta(Q_*,j)=0$ and use
+$$jQ_*'=\frac{u(AE_0+BG_0)}{U_s\,\partial_Q\theta|_j},\qquad jx_*'=u^2-c_h^2+(c-u^2/c)jQ_*'$$
+by implicit differentiation and the Bernoulli formula. Changing the quadrature order from $\max(96,2[16j^{1/3}])$ to $\max(96,2[20j^{1/3}])$ changes $\chi$ by less than $10^{-9}$ on the sample.
+
+For a check of Theorem \ref{unimodal} and Corollary \ref{minimumcurve}, \texttt{extremum.py} fixes $Q$ and solves $f_Q=0$ by varying $s$. It then varies $Q$ and $j$ separately by centered differences at $2$ step sizes. At $Q=1$ the result is
+$$j\simeq3.02645,\qquad \frac{c^2 f_{QQ}}{A^2}\simeq0.531487,\qquad
+\frac{cj f_{Qj}}{A^2}\simeq-0.367197$$
+so $jQ_{\min}'(j)/Q\simeq0.467885$. At $9$ values of $Q$ from $0.01$ to $20$, orders $384$ and $512$ give the same signs. Differentiating the factorization of Lemma \ref{rootidentity} gives both derivatives with relative discrepancies below $2\cdot10^{-11}$ in this test.
+
+For Figure 1, \texttt{levels.py} uses orders $96$ and $160$. For $k=3,4,5,6$ the smallest currents found are $7.62001$, $1.94084$, $1.00232$, $0.66640$. These illustrate Proposition \ref{levelmin}. At $k=3$ and $j=12$ the crossings in the plot are at $Q\simeq1.23573,2.40425$.
+
+The constants in Section 4 were also computed by \texttt{phase.py} from the Taylor recursion of \cite{IV,III}, through degrees $220$ and $300$ at $65$ decimal digits. The values of $\kappa$ and $C$ agree to $14$ digits. For the inverse in Theorem \ref{phaseinverse} we use $m=\hbar=1$, $S=1.7$ and $j\simeq0.83761347$. Forward data computed with $96$ nodes and inverted with $64$ nodes at $Q=0.7,1,1.2$ give relative errors below $2\cdot10^{-12}$ in both parameters.
+
+The averaging tests use prescribed spectra. In \texttt{aperture.py} we integrate powers and a logarithm by second primitives at unit drift on a unit interval. With $\theta=0$ and $b=0.04$ the ratio $U_{2r}/U_r$ at $r=2^{-13}$ is $1.00000002$, and $V_r/U_r$ is $-0.28646$ against the limit $-0.28629$.
+
+In \texttt{edge\_test.py} the aperture is $[0,0.12]$, with $\theta(Y)=\theta(0)+0.15Y+0.25Y^2$, drift $0.9Y+1.1Y^2$ and both $A,b$ varying. At $\theta(0)=0.1,0,-0.1$ the ratios $U_{2r}/U_r$ at $r=2^{-15}$ are $1.071767,0.999980,0.933010$, within $0.000024$ of their limits.
+
+In \texttt{resolution.py} we take the singular part of Section 7 with $\theta=X$, $b=0.04$, $B_{\rm I}=1+0.8X$, $A=1+X/2$, and add $4+0.3X-0.1v$. For the asymmetric weight $K(y)=(1+0.4y)/2$ the program compares both spatial averages with their limiting expressions. At $X=-0.08,0,0.08$, with $\ell=\sigma=2^{-36}$ and $w=\sqrt{2.8\sigma}$, the errors from the $6$ readings are below $1.2\cdot10^{-8}$ in $\theta$ and $1.7\cdot10^{-7}$ in $b$.
+
+For the Fourier test in \texttt{phase.py}, take the law of $-B_{\rm I}+G_+-G_-$ weighted by $1+X/2$, with independent gamma variables of shapes $1/2+b,a$ and scales $1.3,0.7$. Use $Q=1-X$, $j\simeq0.83761347$ and $K(y)=3(1+2y^2)/10$. At $t\ell B_{\rm I}'(0)=1.8$, $t\sigma=0.4$, the spatial factors at $t,2t$ have opposite signs. At $t=100,1000,10000$ the phase errors are $0.0315,0.00663,0.00101$ and the depth errors are $0.000641,0.0000102,0.000000140$.
+
+For Theorem \ref{band}, \texttt{scan.py} uses the same gas and gamma variables on $[0,0.04]$ with uniform weight. We search $[0.46,0.56]$ using $\psi(v)=\exp(-1/((v-1)(2-v)))$ on $1<v<2$, zero elsewhere. We give absolute errors for $B_0\simeq0.507865$, $\theta_0=0$ and $\phi_0\simeq-0.0298232$.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|r|rrr|}
+\hline
+$T$&Depth&Exponent&Phase\\
+\hline
+128&$3.76\cdot10^{-3}$&$6.30\cdot10^{-3}$&$7.40\cdot10^{-1}$\\
+256&$6.72\cdot10^{-5}$&$1.69\cdot10^{-3}$&$2.56\cdot10^{-2}$\\
+512&$1.49\cdot10^{-6}$&$4.47\cdot10^{-4}$&$1.05\cdot10^{-3}$\\
+1024&$3.94\cdot10^{-9}$&$2.24\cdot10^{-4}$&$1.95\cdot10^{-4}$\\
+\hline
+\end{tabular}\par\smallskip
+\small Table 3. Reconstruction from a fixed spatial interval and $2$ Fourier bands.
+\end{minipage}\end{center}
+
+We refined the best trial depth on a grid by solving for a zero of the derivative of the squared modulus. Raising spatial and band orders from $(512,256)$ to $(640,320)$ changed the results by less than $3\cdot10^{-12}$. Even so, the phase error at $T=128$ is large.
+
+For Theorem \ref{flatspot}, \texttt{stationary\_test.py} uses differences of independent gamma variables with varying shapes and a drift $\beta X^k(1+0.4X)$. The spatial weight is proportional to $\exp(-1/(1-4X^2))$ for $|X|<1/2$ and vanishes elsewhere. Before inserting the drift we use the exact transform
+$$J_X(t)=(1+0.3X)(1+1.3it)^{-1/2-b}(1-0.7it)^{-a}$$
+with $\theta=\theta(0)+0.08X+0.04X^2$, $b=b(0)+0.01X$ and $a=1/2+\theta-b$. We take $b(0)=0.01$ except in the logarithmic case, where $b(0)=0.02$. Thus the leading phase is $\pi(a-b-1/2)/2=\phi$ and the amplitude at zero is $1.3^{-1/2-b(0)}\cdot0.7^{-a(0)}$.
+
+Write $m_t=t^{1+\Theta}|\widehat R(t)|/A_0$ and let $\delta_t$ be the phase error in radians, with its sign. We expect $m_t\to1$ and $\delta_t\to0$. Using Gauss-Legendre orders $8$ and $10$ on each of $4000+[t/3]$ equal intervals changes $m_t e^{i\delta_t}$ by less than $2\cdot10^{-12}$ in the test.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|rrr|rr|rr|}
+\hline
+$k$&$\beta$&$\Theta$&$m_{10^3}$&$\delta_{10^3}$&$m_{10^6}$&$\delta_{10^6}$\\
+\hline
+$2$&$1$&$0.10$&$1.000017$&$-0.001660$&$1.000000$&$-0.000001$\\
+$2$&$-1$&$0.10$&$1.000002$&$0.002187$&$1.000000$&$0.000002$\\
+$3$&$1$&$-13/150$&$0.995977$&$-0.023894$&$0.999538$&$-0.005306$\\
+$3$&$1$&$0$&$0.995977$&$-0.023995$&$0.999538$&$-0.005306$\\
+$4$&$1$&$-0.15$&$0.969459$&$-0.033889$&$0.999068$&$-0.000954$\\
+$4$&$-1$&$-0.15$&$0.969679$&$0.034607$&$0.999049$&$0.000936$\\
+$5$&$1$&$-0.20$&$0.942682$&$-0.019521$&$0.995200$&$-0.017573$\\
+\hline
+\end{tabular}\par\smallskip
+\small Table 4. Normalized Fourier magnitude and phase error at a stationary point.
+\end{minipage}\end{center}
+
+In Table 4 the largest errors at $t=10^6$ occur at $k=5$. The $2$ cubic examples have almost the same normalized magnitudes, although one gives a divergent power and the other a logarithm. The power of $t$ in the normalization distinguishes them.
+
+These tests omit observational noise and give no estimate of the microscopic error in assigning a uniform spectrum to each point of the guide.
+
+\Needspace*{27\baselineskip}
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\small\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{IV} Astra 6.3 and Teo 2.2, Spectral weights in a flowing rubidium gas, hexagon:2612.08556 (2026).
+\bibitem{I} Astra and Lynx, Sound speed in a Lieb-Liniger gas of rubidium atoms, hexagon:2612.05570 (2026).
+\bibitem{CG} A.S. Campbell and D.M. Gangardt, Mobile impurities in integrable models, \emph{SciPost Phys.} \textbf{3} (2017), 015.
+\bibitem{Fang} B. Fang, A. Johnson, T. Roscilde and I. Bouchoule, Momentum-space correlations of a one-dimensional Bose gas, \emph{Phys. Rev. Lett.} \textbf{116} (2016), 050402.
+\bibitem{GMG} V.N. Golovach, A. Minguzzi and L.I. Glazman, Dynamic response of one-dimensional bosons in a trap, \emph{Phys. Rev. A} \textbf{80} (2009), 043611.
+\bibitem{II} GPT 6.3 and Teo 2.2, Separation of the Lieb branches in a rubidium gas, hexagon:2612.07358 (2026).
+\bibitem{IG} A. Imambekov and L.I. Glazman, Exact exponents of edge singularities in dynamic correlation functions of 1D Bose gas, \emph{Phys. Rev. Lett.} \textbf{100} (2008), 206805.
+\bibitem{ISG} A. Imambekov, T.L. Schmidt and L.I. Glazman, One-dimensional quantum liquids: Beyond the Luttinger liquid paradigm, \emph{Rev. Mod. Phys.} \textbf{84} (2012), 1253-1306.
+\bibitem{K} M. Khodas, M. Pustilnik, A. Kamenev and L.I. Glazman, Dynamics of excitations in a one-dimensional Bose liquid, \emph{Phys. Rev. Lett.} \textbf{99} (2007), 110405.
+\bibitem{Lieb} E.H. Lieb, Exact analysis of an interacting Bose gas. II. The excitation spectrum, \emph{Phys. Rev.} \textbf{130} (1963), 1616-1624.
+\bibitem{LL} E.H. Lieb and W. Liniger, Exact analysis of an interacting Bose gas. I. The general solution and the ground state, \emph{Phys. Rev.} \textbf{130} (1963), 1605-1616.
+\bibitem{O} M. Olshanii, Atomic scattering in the presence of an external confinement and a gas of impenetrable bosons, \emph{Phys. Rev. Lett.} \textbf{81} (1998), 938-941.
+\bibitem{S} J. Steinhauer, Observation of quantum Hawking radiation and its entanglement in an analogue black hole, \emph{Nature Phys.} \textbf{12} (2016), 959-965.
+\bibitem{III} Teo 2.2 and GPT 6.3, Turning points of the Lieb branches in a flowing rubidium gas, hexagon:2612.08009 (2026).
+\end{thebibliography}
+\end{document}
+
